@@ -77,6 +77,8 @@ export default function ClubPicker() {
         onChange={(ev) => setQ(ev.target.value)}
       />
 
+      <p className="sub">All active clubs are listed, including those with no upcoming events. Category numbers count clubs; numbers beside club names count upcoming events.</p>
+
       <CategoryPills
         counts={counts}
         picks={picks}
@@ -103,7 +105,7 @@ export default function ClubPicker() {
                 className={`chip ${follows.has(o.slug) ? 'on' : ''}`}
                 onClick={() => toggle(o.slug)}
               >
-                {o.name}<span className="n">{o.upcoming}</span>
+                {o.name}<span className="n">{o.upcoming ? `${o.upcoming} upcoming` : 'No upcoming events'}</span>
               </button>
             ))
           : <p className="sub">Nothing here.</p>}

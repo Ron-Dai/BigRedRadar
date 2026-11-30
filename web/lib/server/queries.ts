@@ -1,4 +1,5 @@
 import { sql } from './db'
+import { ORGANIZATION_DIRECTORY_QUERY, type DirectoryRow } from './organization-directory'
 import { applyApprovedClassification, approvedClassification } from '../approved-club-classifications'
 
 export function parseSlugs(raw: string | null): string[] | null {
@@ -9,22 +10,7 @@ export function parseSlugs(raw: string | null): string[] | null {
 }
 
 export async function listOrgs() {
-  const rows = await sql`
-    select
-      o.slug,
-      o.name,
-      o.category,
-      o.is_student_org,
-      count(e.id)::int as upcoming
-    from organizations o
-    join events e
-      on e.org_id = o.id
-     and e.starts_at > now()
-     and e.status = 'scheduled'
-    where o.is_active
-    group by o.slug, o.name, o.category, o.is_student_org
-    order by upcoming desc, o.name
-  `
+  const rows = await sql.unsafe<DirectoryRow[]>(ORGANIZATION_DIRECTORY_QUERY)
 
   return rows.map(row => applyApprovedClassification(row))
 }
