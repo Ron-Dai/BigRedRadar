@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react'
 import DayBrowser from './DayBrowser'
 import { apiGet, eventsPath } from '@/lib/api'
 import { categoryLabel } from '@/lib/categories'
+import { CLUB_INTEREST_LABELS } from '@/lib/club-interest-labels'
 import { useFollows } from '@/lib/follows'
 import type { EventItem } from '@/lib/types'
 
@@ -43,6 +44,9 @@ export default function ClubView({ slug, name }: { slug: string; name: string })
         )}
       </div>
 
+      {org?.tags?.length ? <div className="chips" aria-label="Club interests">
+        {org.tags.map(tag => <span className="chip" key={tag}>{CLUB_INTEREST_LABELS[tag]}</span>)}
+      </div> : null}
       {!events
         ? <p className="status">Loading…</p>
         : events.length

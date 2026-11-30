@@ -4,6 +4,7 @@ import { useState } from 'react'
 import { useRouter } from 'next/navigation'
 import CategoryPills from './CategoryPills'
 import { useFollows } from '@/lib/follows'
+import { CLUB_INTEREST_LABELS } from '@/lib/club-interest-labels'
 
 export default function ClubPicker() {
   const router = useRouter()
@@ -29,7 +30,8 @@ export default function ClubPicker() {
   }
 
   const list = (query
-    ? orgs.filter((o) => o.name.toLowerCase().includes(query))
+    ? orgs.filter((o) => o.name.toLowerCase().includes(query)
+      || o.tags?.some(tag => (CLUB_INTEREST_LABELS[tag] ?? '').toLowerCase().includes(query)))
     : orgs.filter((o) => inPicks(o.category, o.slug))
   ).slice().sort((a, b) => {
     const fa = follows.has(a.slug) ? 1 : 0

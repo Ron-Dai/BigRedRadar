@@ -1,0 +1,5004 @@
+{
+  "schema_version": 1,
+  "source_snapshot_at": "2026-11-18T22:53:30.612Z",
+  "source_checked_at": "2026-11-18T23:12:59.909177+00:00",
+  "approval": "User-delegated review; approved entries only",
+  "organizations": [
+    {
+      "slug": "aap-cornell-aap-association",
+      "name": "AAP - Cornell AAP ASSOCIATION",
+      "category": "media",
+      "tags": [
+        "media:publications",
+        "arts:visual-design"
+      ],
+      "topics": [
+        "media",
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_52211"
+    },
+    {
+      "slug": "absolute-a-cappella",
+      "name": "Absolute A Cappella",
+      "category": "performing-arts",
+      "tags": [
+        "arts:music"
+      ],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26522"
+    },
+    {
+      "slug": "aem-graduate-student-association",
+      "name": "AEM Graduate Student Association",
+      "category": "graduate",
+      "tags": [],
+      "topics": [
+        "business"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26533"
+    },
+    {
+      "slug": "african-graduate-students-association-at-cornell",
+      "name": "AFRICAN GRADUATE STUDENTS ASSOCIATION AT CORNELL",
+      "category": "graduate",
+      "tags": [
+        "community:heritage"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74188"
+    },
+    {
+      "slug": "after-eight-a-cappella",
+      "name": "After Eight A Cappella",
+      "category": "performing-arts",
+      "tags": [
+        "arts:music"
+      ],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26535"
+    },
+    {
+      "slug": "alana-intercultural-programming-board",
+      "name": "ALANA Intercultural Programming Board",
+      "category": "cultural",
+      "tags": [
+        "community:exchange"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26551"
+    },
+    {
+      "slug": "alpha-chi-omega",
+      "name": "Alpha Chi Omega",
+      "category": "greek",
+      "tags": [],
+      "topics": [],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_25369"
+    },
+    {
+      "slug": "alpha-kappa-psi",
+      "name": "Alpha Kappa Psi",
+      "category": "greek",
+      "tags": [],
+      "topics": [
+        "business"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26550"
+    },
+    {
+      "slug": "alumni-affairs-development",
+      "name": "Alumni Affairs & Development",
+      "category": "campus",
+      "tags": [],
+      "topics": [],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_61057"
+    },
+    {
+      "slug": "american-indian-and-indigenous-student-empowerment",
+      "name": "American Indian and Indigenous Student Empowerment",
+      "category": "campus",
+      "tags": [],
+      "topics": [],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74512"
+    },
+    {
+      "slug": "american-institute-of-architecture-students-cornell-chapter",
+      "name": "American Institute of Architecture Students Cornell Chapter",
+      "category": "pre-professional",
+      "tags": [
+        "arts:visual-design"
+      ],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74132"
+    },
+    {
+      "slug": "american-lung-cancer-screening-initiative-at-cornell",
+      "name": "American Lung Cancer Screening Initiative at Cornell",
+      "category": "service",
+      "tags": [
+        "science:health",
+        "service:health-outreach"
+      ],
+      "topics": [
+        "science",
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_55272"
+    },
+    {
+      "slug": "american-red-cross-at-cornell",
+      "name": "American Red Cross at Cornell",
+      "category": "service",
+      "tags": [
+        "service:volunteering"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26568"
+    },
+    {
+      "slug": "american-society-for-biochemistry-and-molecular-biology-cornell-chapter",
+      "name": "American Society for Biochemistry and Molecular Biology Cornell Chapter",
+      "category": "academic",
+      "tags": [
+        "science:biology"
+      ],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74133"
+    },
+    {
+      "slug": "animal-science-graduate-student-association",
+      "name": "Animal Science Graduate Student Association",
+      "category": "graduate",
+      "tags": [
+        "science:biology"
+      ],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26579"
+    },
+    {
+      "slug": "archery-club-at-cornell",
+      "name": "Archery Club at Cornell",
+      "category": "sports",
+      "tags": [
+        "wellbeing:individual-sports"
+      ],
+      "topics": [
+        "wellbeing"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26881"
+    },
+    {
+      "slug": "architects-artists-and-planners-of-color",
+      "name": "Architects, Artists, and Planners of Color",
+      "category": "cultural",
+      "tags": [
+        "community:heritage",
+        "service:accessibility"
+      ],
+      "topics": [
+        "community",
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_55446"
+    },
+    {
+      "slug": "artistic-beads-club",
+      "name": "Artistic Beads Club",
+      "category": "performing-arts",
+      "tags": [
+        "arts:visual-design",
+        "games:crafts"
+      ],
+      "topics": [
+        "arts",
+        "games"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26571"
+    },
+    {
+      "slug": "asha-cornell",
+      "name": "Asha Cornell",
+      "category": "service",
+      "tags": [
+        "service:mentoring",
+        "service:volunteering"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26581"
+    },
+    {
+      "slug": "asian-american-intervarsity",
+      "name": "Asian American Intervarsity",
+      "category": "religious",
+      "tags": [
+        "community:faith"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26514"
+    },
+    {
+      "slug": "asian-asian-american-center",
+      "name": "Asian & Asian American Center",
+      "category": "campus",
+      "tags": [
+        "community:heritage"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_36770"
+    },
+    {
+      "slug": "asian-pacific-americans-for-action",
+      "name": "Asian Pacific Americans for Action",
+      "category": "service",
+      "tags": [
+        "community:heritage",
+        "service:accessibility",
+        "policy:discussion"
+      ],
+      "topics": [
+        "community",
+        "service",
+        "policy"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26563"
+    },
+    {
+      "slug": "asociaci-n-de-centroamericanos-unidos",
+      "name": "Asociaci\u00f3n de CentroAmericanos Unidos",
+      "category": "cultural",
+      "tags": [
+        "community:heritage"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_64453"
+    },
+    {
+      "slug": "assisting-people-across-nations",
+      "name": "Assisting People Across Nations",
+      "category": "service",
+      "tags": [
+        "service:volunteering",
+        "service:health-outreach",
+        "policy:international-affairs"
+      ],
+      "topics": [
+        "service",
+        "policy"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74361"
+    },
+    {
+      "slug": "assorted-aces",
+      "name": "Assorted Aces",
+      "category": "performing-arts",
+      "tags": [
+        "arts:dance"
+      ],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26513"
+    },
+    {
+      "slug": "atlantic-hope-cornell",
+      "name": "Atlantic Hope @ Cornell",
+      "category": "campus",
+      "tags": [],
+      "topics": [],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74506"
+    },
+    {
+      "slug": "automotive-society-at-cornell",
+      "name": "Automotive Society at Cornell",
+      "category": "interest",
+      "tags": [],
+      "topics": [
+        "games"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74351"
+    },
+    {
+      "slug": "barbell-club-at-cornell",
+      "name": "Barbell Club at Cornell",
+      "category": "sports",
+      "tags": [
+        "wellbeing:individual-sports",
+        "wellbeing:fitness"
+      ],
+      "topics": [
+        "wellbeing"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26885"
+    },
+    {
+      "slug": "beekeeping-club-at-cornell",
+      "name": "Beekeeping Club at Cornell",
+      "category": "interest",
+      "tags": [
+        "science:biology"
+      ],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26606"
+    },
+    {
+      "slug": "beta-rho-chi",
+      "name": "Beta Rho Chi",
+      "category": "greek",
+      "tags": [
+        "science:biology",
+        "science:health"
+      ],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74241"
+    },
+    {
+      "slug": "between-the-pages",
+      "name": "Between the Pages",
+      "category": "interest",
+      "tags": [],
+      "topics": [
+        "media"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_72171"
+    },
+    {
+      "slug": "big-red-billiards-club",
+      "name": "Big Red Billiards Club",
+      "category": "sports",
+      "tags": [
+        "wellbeing:individual-sports"
+      ],
+      "topics": [
+        "wellbeing"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_28176"
+    },
+    {
+      "slug": "big-red-brewing",
+      "name": "Big Red Brewing",
+      "category": "graduate",
+      "tags": [
+        "games:food"
+      ],
+      "topics": [
+        "games"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_29744"
+    },
+    {
+      "slug": "big-red-marching-band",
+      "name": "Big Red Marching Band",
+      "category": "performing-arts",
+      "tags": [
+        "arts:music"
+      ],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26645"
+    },
+    {
+      "slug": "big-red-pep-band-at-cornell-university",
+      "name": "Big Red Pep Band at Cornell University",
+      "category": "performing-arts",
+      "tags": [
+        "arts:music"
+      ],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26646"
+    },
+    {
+      "slug": "big-red-smiles-at-cornell",
+      "name": "Big Red Smiles at Cornell",
+      "category": "pre-professional",
+      "tags": [
+        "science:health"
+      ],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74432"
+    },
+    {
+      "slug": "big-red-sports-network-brsn",
+      "name": "Big Red Sports Network (BRSN)",
+      "category": "media",
+      "tags": [
+        "media:journalism",
+        "media:broadcast"
+      ],
+      "topics": [
+        "media"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26647"
+    },
+    {
+      "slug": "biological-environmental-engineering-graduate-student-association",
+      "name": "Biological & Environmental Engineering Graduate Student Association",
+      "category": "graduate",
+      "tags": [
+        "service:sustainability"
+      ],
+      "topics": [
+        "service",
+        "technology",
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26605"
+    },
+    {
+      "slug": "biomedical-and-translational-sciences",
+      "name": "Biomedical and Translational Sciences",
+      "category": "campus",
+      "tags": [
+        "science:biology",
+        "science:health"
+      ],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": false,
+      "source_url": "https://www.vet.cornell.edu/departments-centers-and-institutes/biomedical-and-translational-sciences"
+    },
+    {
+      "slug": "black-architects-artists-and-planners",
+      "name": "Black Architects, Artists, and Planners",
+      "category": "cultural",
+      "tags": [
+        "community:heritage",
+        "arts:visual-design"
+      ],
+      "topics": [
+        "community",
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_72458"
+    },
+    {
+      "slug": "black-bio-medical-and-technical-association",
+      "name": "Black Bio-medical and Technical Association",
+      "category": "pre-professional",
+      "tags": [
+        "science:health",
+        "service:accessibility"
+      ],
+      "topics": [
+        "science",
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26603"
+    },
+    {
+      "slug": "black-graduate-professional-student-association",
+      "name": "Black Graduate Professional Student Association",
+      "category": "graduate",
+      "tags": [
+        "community:heritage"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26612"
+    },
+    {
+      "slug": "black-women-s-support-network",
+      "name": "Black Women's Support Network",
+      "category": "cultural",
+      "tags": [
+        "community:heritage"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26658"
+    },
+    {
+      "slug": "blackgen-capital",
+      "name": "BlackGen Capital",
+      "category": "pre-professional",
+      "tags": [
+        "business:finance",
+        "service:accessibility"
+      ],
+      "topics": [
+        "business",
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_32422"
+    },
+    {
+      "slug": "botanic-gardens-learning-by-leading",
+      "name": "Botanic Gardens Learning By Leading",
+      "category": "campus",
+      "tags": [
+        "science:environment",
+        "service:sustainability",
+        "service:mentoring"
+      ],
+      "topics": [
+        "science",
+        "service"
+      ],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_68849"
+    },
+    {
+      "slug": "breakfree",
+      "name": "BreakFree",
+      "category": "performing-arts",
+      "tags": [
+        "arts:dance"
+      ],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26639"
+    },
+    {
+      "slug": "building-ourselves-through-sisterhood-and-service-peer-mentorship-program",
+      "name": "Building Ourselves Through Sisterhood and Service Peer Mentorship Program",
+      "category": "service",
+      "tags": [
+        "service:mentoring",
+        "community:heritage"
+      ],
+      "topics": [
+        "service",
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26630"
+    },
+    {
+      "slug": "caps-group-therapy",
+      "name": "CAPS Group Therapy",
+      "category": "campus",
+      "tags": [],
+      "topics": [],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74284"
+    },
+    {
+      "slug": "caribbean-students-association",
+      "name": "Caribbean Students' Association",
+      "category": "cultural",
+      "tags": [
+        "community:heritage"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26859"
+    },
+    {
+      "slug": "caribbean-students-association-dance-ensemble-at-cornell",
+      "name": "Caribbean Students' Association Dance Ensemble at Cornell",
+      "category": "performing-arts",
+      "tags": [
+        "arts:dance",
+        "community:heritage"
+      ],
+      "topics": [
+        "arts",
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26711"
+    },
+    {
+      "slug": "catholic-community-at-cornell",
+      "name": "Catholic Community at Cornell",
+      "category": "religious",
+      "tags": [
+        "community:faith"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26687"
+    },
+    {
+      "slug": "center-for-regional-economic-advancement",
+      "name": "Center for Regional Economic Advancement",
+      "category": "campus",
+      "tags": [],
+      "topics": [],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_68854"
+    },
+    {
+      "slug": "center-for-sustainable-global-enterprise-johnson",
+      "name": "Center for Sustainable Global Enterprise - Johnson",
+      "category": "campus",
+      "tags": [
+        "service:sustainability"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_72363"
+    },
+    {
+      "slug": "chabad-at-cornell",
+      "name": "Chabad at Cornell",
+      "category": "religious",
+      "tags": [
+        "community:faith"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26744"
+    },
+    {
+      "slug": "chemists-for-outreach-and-graduate-inclusion",
+      "name": "Chemists for Outreach and Graduate Inclusion",
+      "category": "graduate",
+      "tags": [
+        "science:chemistry",
+        "service:accessibility"
+      ],
+      "topics": [
+        "science",
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_47367"
+    },
+    {
+      "slug": "chinese-drama-society-at-cornell",
+      "name": "Chinese Drama Society at Cornell",
+      "category": "performing-arts",
+      "tags": [
+        "arts:theater",
+        "community:languages"
+      ],
+      "topics": [
+        "arts",
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26704"
+    },
+    {
+      "slug": "chordials",
+      "name": "Chordials",
+      "category": "performing-arts",
+      "tags": [
+        "arts:music"
+      ],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26761"
+    },
+    {
+      "slug": "chorus-at-cornell-university",
+      "name": "Chorus at Cornell University",
+      "category": "performing-arts",
+      "tags": [
+        "arts:music"
+      ],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26891"
+    },
+    {
+      "slug": "cinema-student-advisory-board-at-cornell-university",
+      "name": "Cinema Student Advisory Board at Cornell University",
+      "category": "media",
+      "tags": [
+        "media:film-photo"
+      ],
+      "topics": [
+        "media"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26774"
+    },
+    {
+      "slug": "civil-and-environmental-engineering-graduate-student-association",
+      "name": "Civil and Environmental Engineering Graduate Student Association",
+      "category": "graduate",
+      "tags": [],
+      "topics": [
+        "technology"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26724"
+    },
+    {
+      "slug": "classics-society-at-cornell",
+      "name": "Classics Society at Cornell",
+      "category": "academic",
+      "tags": [
+        "community:languages"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26786"
+    },
+    {
+      "slug": "coastal-conservation-club-at-cornell",
+      "name": "Coastal Conservation Club at Cornell",
+      "category": "service",
+      "tags": [
+        "science:environment",
+        "service:sustainability",
+        "service:volunteering"
+      ],
+      "topics": [
+        "science",
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74347"
+    },
+    {
+      "slug": "cog-dog-theatre-troupe",
+      "name": "Cog Dog Theatre Troupe",
+      "category": "performing-arts",
+      "tags": [
+        "arts:theater"
+      ],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26719"
+    },
+    {
+      "slug": "college-of-arts-sciences",
+      "name": "College of Arts & Sciences",
+      "category": "campus",
+      "tags": [],
+      "topics": [],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74513"
+    },
+    {
+      "slug": "colombianos-unidos",
+      "name": "Colombianos Unidos",
+      "category": "cultural",
+      "tags": [
+        "community:heritage"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74025"
+    },
+    {
+      "slug": "community-elderly-partnership-at-cornell",
+      "name": "Community Elderly Partnership at Cornell",
+      "category": "service",
+      "tags": [
+        "service:volunteering"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26728"
+    },
+    {
+      "slug": "compass-the-cornell-george-junior-republic-partnership",
+      "name": "Compass: The Cornell & George Junior Republic Partnership",
+      "category": "service",
+      "tags": [
+        "service:mentoring",
+        "service:volunteering"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26821"
+    },
+    {
+      "slug": "computational-biology-graduate-student-association",
+      "name": "Computational Biology Graduate Student Association",
+      "category": "graduate",
+      "tags": [
+        "science:biology"
+      ],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26692"
+    },
+    {
+      "slug": "computational-sustainability-club-at-cornell",
+      "name": "Computational Sustainability Club at Cornell",
+      "category": "academic",
+      "tags": [
+        "technology:software",
+        "science:environment",
+        "service:sustainability"
+      ],
+      "topics": [
+        "technology",
+        "science",
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74394"
+    },
+    {
+      "slug": "convocation-committee",
+      "name": "Convocation Committee",
+      "category": "campus",
+      "tags": [],
+      "topics": [],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_28219"
+    },
+    {
+      "slug": "cornell-alpha-fund-club",
+      "name": "Cornell Alpha Fund Club",
+      "category": "pre-professional",
+      "tags": [
+        "business:finance"
+      ],
+      "topics": [
+        "business"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_47215"
+    },
+    {
+      "slug": "cornell-asian-pacific-student-union",
+      "name": "Cornell Asian Pacific Student Union",
+      "category": "cultural",
+      "tags": [
+        "community:heritage",
+        "community:exchange"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26678"
+    },
+    {
+      "slug": "cornell-athletics",
+      "name": "Cornell Athletics",
+      "category": "campus",
+      "tags": [],
+      "topics": [
+        "wellbeing"
+      ],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_55199"
+    },
+    {
+      "slug": "cornell-bioacoustics-club",
+      "name": "Cornell Bioacoustics Club",
+      "category": "interest",
+      "tags": [
+        "wellbeing:outdoors"
+      ],
+      "topics": [
+        "wellbeing"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74213"
+    },
+    {
+      "slug": "cornell-chapter-of-partners-in-health-engage",
+      "name": "Cornell Chapter of Partners in Health Engage",
+      "category": "service",
+      "tags": [
+        "science:health",
+        "service:health-outreach"
+      ],
+      "topics": [
+        "science",
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74430"
+    },
+    {
+      "slug": "cornell-chimes",
+      "name": "Cornell Chimes",
+      "category": "campus",
+      "tags": [
+        "arts:music"
+      ],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_50908"
+    },
+    {
+      "slug": "cornell-club-ice-hockey-d2",
+      "name": "Cornell Club Ice Hockey D2",
+      "category": "sports",
+      "tags": [
+        "wellbeing:team-sports"
+      ],
+      "topics": [
+        "wellbeing"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27097"
+    },
+    {
+      "slug": "cornell-cognitive-science-club",
+      "name": "Cornell Cognitive Science Club",
+      "category": "academic",
+      "tags": [],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74400"
+    },
+    {
+      "slug": "cornell-companions",
+      "name": "Cornell Companions",
+      "category": "campus",
+      "tags": [
+        "science:health",
+        "service:volunteering"
+      ],
+      "topics": [
+        "science",
+        "service"
+      ],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74286"
+    },
+    {
+      "slug": "cornell-concert-commission",
+      "name": "Cornell Concert Commission",
+      "category": "campus",
+      "tags": [
+        "arts:music"
+      ],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26822"
+    },
+    {
+      "slug": "cornell-consulting-club",
+      "name": "Cornell Consulting Club",
+      "category": "pre-professional",
+      "tags": [
+        "business:consulting"
+      ],
+      "topics": [
+        "business"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26827"
+    },
+    {
+      "slug": "cornell-coptic-club",
+      "name": "Cornell Coptic Club",
+      "category": "religious",
+      "tags": [
+        "community:faith"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74068"
+    },
+    {
+      "slug": "cornell-credit-investment-club",
+      "name": "Cornell Credit Investment Club",
+      "category": "pre-professional",
+      "tags": [
+        "business:finance"
+      ],
+      "topics": [
+        "business"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74416"
+    },
+    {
+      "slug": "cornell-fashion-industry-network",
+      "name": "Cornell Fashion Industry Network",
+      "category": "pre-professional",
+      "tags": [
+        "arts:fashion"
+      ],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26733"
+    },
+    {
+      "slug": "cornell-filipino-student-association",
+      "name": "Cornell Filipino Student Association",
+      "category": "cultural",
+      "tags": [
+        "community:heritage"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27018"
+    },
+    {
+      "slug": "cornell-graduate-product-management-club",
+      "name": "Cornell Graduate Product Management Club",
+      "category": "graduate",
+      "tags": [],
+      "topics": [
+        "technology",
+        "business"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74391"
+    },
+    {
+      "slug": "cornell-housing",
+      "name": "Cornell Housing",
+      "category": "campus",
+      "tags": [],
+      "topics": [],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_50132"
+    },
+    {
+      "slug": "cornell-icpc-club",
+      "name": "Cornell ICPC Club",
+      "category": "academic",
+      "tags": [
+        "technology:software"
+      ],
+      "topics": [
+        "technology"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_32567"
+    },
+    {
+      "slug": "cornell-matcha-club",
+      "name": "Cornell Matcha Club",
+      "category": "interest",
+      "tags": [
+        "games:food"
+      ],
+      "topics": [
+        "games"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74356"
+    },
+    {
+      "slug": "cornell-negotiation-student-society",
+      "name": "Cornell Negotiation Student Society",
+      "category": "graduate",
+      "tags": [],
+      "topics": [],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74229"
+    },
+    {
+      "slug": "cornell-nuclear-is-clean-energy-club",
+      "name": "Cornell Nuclear is Clean Energy Club",
+      "category": "academic",
+      "tags": [
+        "science:environment",
+        "service:sustainability",
+        "policy:discussion"
+      ],
+      "topics": [
+        "science",
+        "service",
+        "policy"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74338"
+    },
+    {
+      "slug": "cornell-political-union",
+      "name": "Cornell Political Union",
+      "category": "political",
+      "tags": [
+        "policy:discussion"
+      ],
+      "topics": [
+        "policy"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26847"
+    },
+    {
+      "slug": "cornell-public-affairs-student-society",
+      "name": "Cornell Public Affairs Student Society",
+      "category": "graduate",
+      "tags": [
+        "policy:discussion"
+      ],
+      "topics": [
+        "policy"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26842"
+    },
+    {
+      "slug": "cornell-public-health",
+      "name": "Cornell Public Health",
+      "category": "campus",
+      "tags": [],
+      "topics": [],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74507"
+    },
+    {
+      "slug": "cornell-roundnet",
+      "name": "Cornell Roundnet",
+      "category": "sports",
+      "tags": [
+        "wellbeing:team-sports"
+      ],
+      "topics": [
+        "wellbeing"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27504"
+    },
+    {
+      "slug": "cornell-russian-language-club",
+      "name": "Cornell Russian Language Club",
+      "category": "cultural",
+      "tags": [
+        "community:languages",
+        "community:exchange"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74392"
+    },
+    {
+      "slug": "cornell-s-chapter-of-the-diabetes-link",
+      "name": "Cornell's Chapter of The Diabetes Link",
+      "category": "service",
+      "tags": [
+        "science:health"
+      ],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_72084"
+    },
+    {
+      "slug": "cornell-school-of-integrated-plant-sciences-graduate-student-council-club",
+      "name": "Cornell School of Integrated Plant Sciences Graduate Student Council Club",
+      "category": "graduate",
+      "tags": [
+        "science:biology"
+      ],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74447"
+    },
+    {
+      "slug": "cornell-supper-club",
+      "name": "Cornell Supper Club",
+      "category": "interest",
+      "tags": [
+        "games:food",
+        "business:hospitality"
+      ],
+      "topics": [
+        "games",
+        "business"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74393"
+    },
+    {
+      "slug": "cornell-undergraduate-animal-behavior-club",
+      "name": "Cornell Undergraduate Animal Behavior Club",
+      "category": "academic",
+      "tags": [
+        "science:biology"
+      ],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74437"
+    },
+    {
+      "slug": "cornell-university-chorale",
+      "name": "Cornell University Chorale",
+      "category": "performing-arts",
+      "tags": [
+        "arts:music"
+      ],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74012"
+    },
+    {
+      "slug": "cornell-university-diversity-admissions-ambassadors",
+      "name": "Cornell University Diversity Admissions Ambassadors",
+      "category": "service",
+      "tags": [
+        "service:mentoring"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26906"
+    },
+    {
+      "slug": "cornellians-for-israel",
+      "name": "Cornellians for Israel",
+      "category": "political",
+      "tags": [
+        "policy:organizing"
+      ],
+      "topics": [
+        "policy"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_28230"
+    },
+    {
+      "slug": "cr-me-de-cornell",
+      "name": "Cr\u00e8me de Cornell",
+      "category": "media",
+      "tags": [
+        "media:publications",
+        "games:food"
+      ],
+      "topics": [
+        "media",
+        "games"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26738"
+    },
+    {
+      "slug": "cricket-club-at-cornell",
+      "name": "Cricket Club at Cornell",
+      "category": "sports",
+      "tags": [
+        "wellbeing:team-sports"
+      ],
+      "topics": [
+        "wellbeing"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26852"
+    },
+    {
+      "slug": "dairy-science-club-at-cornell-university",
+      "name": "Dairy Science Club at Cornell University",
+      "category": "pre-professional",
+      "tags": [
+        "science:biology"
+      ],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26899"
+    },
+    {
+      "slug": "data-for-good-in-policy-at-cornell",
+      "name": "Data for Good in Policy at Cornell",
+      "category": "graduate",
+      "tags": [
+        "technology:ai-data",
+        "business:consulting"
+      ],
+      "topics": [
+        "technology",
+        "business"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74434"
+    },
+    {
+      "slug": "data-journal-at-cornell",
+      "name": "Data Journal at Cornell",
+      "category": "media",
+      "tags": [
+        "technology:ai-data",
+        "media:journalism"
+      ],
+      "topics": [
+        "technology",
+        "media"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_47355"
+    },
+    {
+      "slug": "delta-sigma-theta",
+      "name": "Delta Sigma Theta",
+      "category": "greek",
+      "tags": [],
+      "topics": [],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_25357"
+    },
+    {
+      "slug": "democrats-at-cornell-university",
+      "name": "Democrats at Cornell University",
+      "category": "political",
+      "tags": [
+        "policy:organizing"
+      ],
+      "topics": [
+        "policy"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26898"
+    },
+    {
+      "slug": "design-consulting-at-cornell",
+      "name": "Design Consulting at Cornell",
+      "category": "performing-arts",
+      "tags": [
+        "arts:visual-design"
+      ],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_64325"
+    },
+    {
+      "slug": "development-in-games-association",
+      "name": "Development in Games Association",
+      "category": "gaming",
+      "tags": [
+        "games:video-games"
+      ],
+      "topics": [
+        "games"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26957"
+    },
+    {
+      "slug": "diversity-in-cornell-economics",
+      "name": "Diversity in Cornell Economics",
+      "category": "graduate",
+      "tags": [
+        "service:accessibility"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_29260"
+    },
+    {
+      "slug": "diwan-foundation",
+      "name": "Diwan Foundation",
+      "category": "campus",
+      "tags": [],
+      "topics": [],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74106"
+    },
+    {
+      "slug": "dom-kultury",
+      "name": "Dom Kultury",
+      "category": "cultural",
+      "tags": [
+        "community:heritage",
+        "games:food"
+      ],
+      "topics": [
+        "community",
+        "games"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74143"
+    },
+    {
+      "slug": "drawing-club",
+      "name": "Drawing Club",
+      "category": "performing-arts",
+      "tags": [
+        "arts:visual-design"
+      ],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74372"
+    },
+    {
+      "slug": "dream-team-at-cornell",
+      "name": "DREAM Team at Cornell",
+      "category": "service",
+      "tags": [
+        "service:accessibility"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26967"
+    },
+    {
+      "slug": "dungeons-and-dragons-at-cornell",
+      "name": "Dungeons and Dragons at Cornell",
+      "category": "gaming",
+      "tags": [
+        "games:tabletop"
+      ],
+      "topics": [
+        "games"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_55977"
+    },
+    {
+      "slug": "dyson-undergrad",
+      "name": "Dyson Undergrad",
+      "category": "campus",
+      "tags": [],
+      "topics": [],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74462"
+    },
+    {
+      "slug": "e-motion",
+      "name": "E.Motion",
+      "category": "performing-arts",
+      "tags": [
+        "arts:dance"
+      ],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26991"
+    },
+    {
+      "slug": "ears-empathy-assistance-and-referral-service",
+      "name": "EARS - Empathy Assistance and Referral Service",
+      "category": "service",
+      "tags": [
+        "wellbeing:mindfulness",
+        "service:health-outreach"
+      ],
+      "topics": [
+        "wellbeing",
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26979"
+    },
+    {
+      "slug": "earth-and-atmospheric-sciences",
+      "name": "Earth and Atmospheric Sciences",
+      "category": "campus",
+      "tags": [
+        "science:environment"
+      ],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_30992"
+    },
+    {
+      "slug": "eastern-music-ensemble-at-cornell",
+      "name": "Eastern Music Ensemble at Cornell",
+      "category": "performing-arts",
+      "tags": [
+        "arts:music",
+        "community:exchange"
+      ],
+      "topics": [
+        "arts",
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_28068"
+    },
+    {
+      "slug": "eco-artivism-club-at-cornell",
+      "name": "Eco Artivism Club at Cornell",
+      "category": "performing-arts",
+      "tags": [
+        "arts:visual-design",
+        "service:sustainability"
+      ],
+      "topics": [
+        "arts",
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74155"
+    },
+    {
+      "slug": "ecology-house-hurlburt-residential-college-for-environmental-education-and-aware",
+      "name": "Ecology House - Hurlburt Residential College for Environmental Education and Awareness",
+      "category": "residential",
+      "tags": [
+        "service:sustainability",
+        "science:biology"
+      ],
+      "topics": [
+        "service",
+        "science"
+      ],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_25046"
+    },
+    {
+      "slug": "emba-women-s-leadership-and-advocacy-network-at-cornell",
+      "name": "EMBA Women's Leadership and Advocacy Network at Cornell",
+      "category": "graduate",
+      "tags": [
+        "service:accessibility"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74158"
+    },
+    {
+      "slug": "end-overdose-chapter-at-cornell",
+      "name": "End Overdose Chapter at Cornell",
+      "category": "service",
+      "tags": [
+        "service:health-outreach"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_73990"
+    },
+    {
+      "slug": "energy-transition-club-at-cornell",
+      "name": "Energy Transition Club at Cornell",
+      "category": "pre-professional",
+      "tags": [
+        "service:sustainability"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_73871"
+    },
+    {
+      "slug": "eng-american-society-of-civil-engineers",
+      "name": "ENG - American Society of Civil Engineers",
+      "category": "pre-professional",
+      "tags": [],
+      "topics": [
+        "technology"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26577"
+    },
+    {
+      "slug": "eng-cornell-electronic-circuits-society",
+      "name": "ENG - Cornell Electronic Circuits Society",
+      "category": "graduate",
+      "tags": [
+        "technology:robotics"
+      ],
+      "topics": [
+        "technology"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74152"
+    },
+    {
+      "slug": "engineers-mba-club-at-cornell",
+      "name": "Engineers\u2019 MBA Club at Cornell",
+      "category": "graduate",
+      "tags": [],
+      "topics": [
+        "technology",
+        "business"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74358"
+    },
+    {
+      "slug": "environmental-collaborative",
+      "name": "Environmental Collaborative",
+      "category": "service",
+      "tags": [
+        "service:sustainability"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26994"
+    },
+    {
+      "slug": "equity-research-at-cornell",
+      "name": "Equity Research at Cornell",
+      "category": "pre-professional",
+      "tags": [
+        "business:finance",
+        "media:publications"
+      ],
+      "topics": [
+        "business",
+        "media"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_28071"
+    },
+    {
+      "slug": "ethiopian-eritrean-student-association",
+      "name": "Ethiopian-Eritrean Student Association",
+      "category": "cultural",
+      "tags": [
+        "community:heritage"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26987"
+    },
+    {
+      "slug": "fantasy-and-epics-book-club",
+      "name": "Fantasy and Epics Book Club",
+      "category": "interest",
+      "tags": [],
+      "topics": [
+        "media"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74382"
+    },
+    {
+      "slug": "farmer-s-market-at-cornell",
+      "name": "Farmer's Market at Cornell",
+      "category": "interest",
+      "tags": [
+        "games:food"
+      ],
+      "topics": [
+        "games"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74055"
+    },
+    {
+      "slug": "film-club-at-cornell",
+      "name": "Film Club at Cornell",
+      "category": "media",
+      "tags": [
+        "media:film-photo"
+      ],
+      "topics": [
+        "media"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27019"
+    },
+    {
+      "slug": "first-generation-low-income-student-support",
+      "name": "First-Generation & Low-Income Student Support",
+      "category": "campus",
+      "tags": [
+        "service:accessibility"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_70929"
+    },
+    {
+      "slug": "first-generation-student-union",
+      "name": "First Generation Student Union",
+      "category": "service",
+      "tags": [
+        "service:accessibility"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27022"
+    },
+    {
+      "slug": "food-and-beverage-society",
+      "name": "Food and Beverage Society",
+      "category": "pre-professional",
+      "tags": [
+        "business:hospitality",
+        "games:food"
+      ],
+      "topics": [
+        "business",
+        "games"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_64271"
+    },
+    {
+      "slug": "food-recovery-network-at-cornell",
+      "name": "Food Recovery Network at Cornell",
+      "category": "service",
+      "tags": [
+        "service:volunteering",
+        "games:food"
+      ],
+      "topics": [
+        "service",
+        "games"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26832"
+    },
+    {
+      "slug": "gender-justice-advocacy-coalition",
+      "name": "Gender Justice Advocacy Coalition",
+      "category": "service",
+      "tags": [
+        "service:accessibility"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_29096"
+    },
+    {
+      "slug": "georgian-students-society",
+      "name": "Georgian Students Society",
+      "category": "cultural",
+      "tags": [
+        "community:heritage",
+        "community:exchange"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74428"
+    },
+    {
+      "slug": "gift-of-life-cornell-university",
+      "name": "Gift of Life Cornell University",
+      "category": "service",
+      "tags": [
+        "service:health-outreach",
+        "science:health"
+      ],
+      "topics": [
+        "service",
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27056"
+    },
+    {
+      "slug": "global-action-impact-association",
+      "name": "Global Action Impact Association",
+      "category": "service",
+      "tags": [
+        "service:sustainability"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74081"
+    },
+    {
+      "slug": "global-china-connection-at-cornell",
+      "name": "Global China Connection at Cornell",
+      "category": "pre-professional",
+      "tags": [],
+      "topics": [
+        "business"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27044"
+    },
+    {
+      "slug": "graduate-league-of-women-in-mechanical-and-aerospace-engineering",
+      "name": "Graduate League of Women in Mechanical and Aerospace Engineering",
+      "category": "graduate",
+      "tags": [
+        "technology:mechanical",
+        "service:accessibility"
+      ],
+      "topics": [
+        "technology",
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_72088"
+    },
+    {
+      "slug": "greenclub",
+      "name": "GreenClub",
+      "category": "service",
+      "tags": [
+        "service:sustainability"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_64323"
+    },
+    {
+      "slug": "guac-magazine",
+      "name": "Guac Magazine",
+      "category": "media",
+      "tags": [
+        "media:publications"
+      ],
+      "topics": [
+        "media"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27066"
+    },
+    {
+      "slug": "guiding-eyes-at-cornell",
+      "name": "Guiding Eyes at Cornell",
+      "category": "service",
+      "tags": [
+        "service:volunteering",
+        "service:accessibility"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27046"
+    },
+    {
+      "slug": "habitat-for-humanity-cornell-chapter",
+      "name": "Habitat for Humanity Cornell Chapter",
+      "category": "service",
+      "tags": [
+        "service:volunteering"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27071"
+    },
+    {
+      "slug": "hangovers-at-cornell-university",
+      "name": "Hangovers at Cornell University",
+      "category": "performing-arts",
+      "tags": [
+        "arts:music"
+      ],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27078"
+    },
+    {
+      "slug": "hasbrouck-community",
+      "name": "Hasbrouck Community",
+      "category": "residential",
+      "tags": [],
+      "topics": [],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_50131"
+    },
+    {
+      "slug": "haven-the-lgbtq-student-union",
+      "name": "Haven: The LGBTQ Student Union",
+      "category": "cultural",
+      "tags": [
+        "community:heritage",
+        "service:accessibility"
+      ],
+      "topics": [
+        "community",
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27080"
+    },
+    {
+      "slug": "hawaii-club-at-cornell",
+      "name": "Hawaii Club at Cornell",
+      "category": "cultural",
+      "tags": [
+        "community:heritage"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27081"
+    },
+    {
+      "slug": "health-education-and-awareness-raising-together",
+      "name": "Health Education and Awareness Raising Together",
+      "category": "service",
+      "tags": [
+        "service:health-outreach",
+        "service:mentoring",
+        "science:health"
+      ],
+      "topics": [
+        "service",
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_56061"
+    },
+    {
+      "slug": "healthcare-review-at-cornell",
+      "name": "Healthcare Review at Cornell",
+      "category": "media",
+      "tags": [
+        "media:publications",
+        "science:health"
+      ],
+      "topics": [
+        "media",
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26716"
+    },
+    {
+      "slug": "hearsay-a-cappella",
+      "name": "Hearsay A Cappella",
+      "category": "performing-arts",
+      "tags": [
+        "arts:music"
+      ],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27086"
+    },
+    {
+      "slug": "hillel-at-cornell",
+      "name": "Hillel at Cornell",
+      "category": "religious",
+      "tags": [
+        "community:faith"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27094"
+    },
+    {
+      "slug": "history-of-architecture-and-urbanism-society",
+      "name": "History of Architecture and Urbanism Society",
+      "category": "graduate",
+      "tags": [],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27079"
+    },
+    {
+      "slug": "history-of-art-and-visual-studies-association-havsa",
+      "name": "History of Art and Visual Studies Association HAVSA",
+      "category": "graduate",
+      "tags": [
+        "arts:visual-design"
+      ],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74426"
+    },
+    {
+      "slug": "hotel-ezra-cornell",
+      "name": "Hotel Ezra Cornell",
+      "category": "pre-professional",
+      "tags": [
+        "business:hospitality",
+        "games:food"
+      ],
+      "topics": [
+        "business",
+        "games"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27087"
+    },
+    {
+      "slug": "hotel-school-diversity-and-inclusion-office",
+      "name": "Hotel School Diversity and Inclusion Office",
+      "category": "campus",
+      "tags": [],
+      "topics": [],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_29026"
+    },
+    {
+      "slug": "hu-shih-hall",
+      "name": "Hu Shih Hall",
+      "category": "residential",
+      "tags": [],
+      "topics": [],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_67932"
+    },
+    {
+      "slug": "human-centered-design-graduate-student-association",
+      "name": "Human Centered Design Graduate Student Association",
+      "category": "graduate",
+      "tags": [],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26953"
+    },
+    {
+      "slug": "ignite",
+      "name": "Ignite",
+      "category": "religious",
+      "tags": [
+        "community:faith"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74041"
+    },
+    {
+      "slug": "illuminations",
+      "name": "Illuminations",
+      "category": "performing-arts",
+      "tags": [
+        "arts:dance",
+        "community:heritage"
+      ],
+      "topics": [
+        "arts",
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27120"
+    },
+    {
+      "slug": "ilr-black-student-union",
+      "name": "ILR Black Student Union",
+      "category": "cultural",
+      "tags": [
+        "community:heritage"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_73984"
+    },
+    {
+      "slug": "ilr-international-graduate-student-association",
+      "name": "ILR International Graduate Student Association",
+      "category": "graduate",
+      "tags": [
+        "community:international"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27121"
+    },
+    {
+      "slug": "impact-investing-at-cornell",
+      "name": "Impact Investing at Cornell",
+      "category": "pre-professional",
+      "tags": [
+        "business:finance"
+      ],
+      "topics": [
+        "business"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26773"
+    },
+    {
+      "slug": "independent-freedom-caucus",
+      "name": "Independent Freedom Caucus",
+      "category": "political",
+      "tags": [
+        "policy:discussion",
+        "policy:organizing"
+      ],
+      "topics": [
+        "policy"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_54542"
+    },
+    {
+      "slug": "indoor-drumline-at-cornell-university",
+      "name": "Indoor Drumline at Cornell University",
+      "category": "performing-arts",
+      "tags": [
+        "arts:music"
+      ],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27127"
+    },
+    {
+      "slug": "interdisciplinary-psychology-club-at-cornell",
+      "name": "Interdisciplinary Psychology Club at Cornell",
+      "category": "academic",
+      "tags": [],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_73967"
+    },
+    {
+      "slug": "interfaith-council-at-cornell",
+      "name": "Interfaith Council at Cornell",
+      "category": "religious",
+      "tags": [
+        "community:faith"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27128"
+    },
+    {
+      "slug": "interfraternity-council",
+      "name": "Interfraternity Council",
+      "category": "greek",
+      "tags": [],
+      "topics": [],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27112"
+    },
+    {
+      "slug": "international-business-association-at-cornell",
+      "name": "International Business Association at Cornell",
+      "category": "pre-professional",
+      "tags": [],
+      "topics": [
+        "business"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26770"
+    },
+    {
+      "slug": "international-interior-design-association-cornell-campus-chapter",
+      "name": "International Interior Design Association Cornell Campus Chapter",
+      "category": "pre-professional",
+      "tags": [
+        "arts:visual-design"
+      ],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74379"
+    },
+    {
+      "slug": "international-students-association",
+      "name": "International Students Association",
+      "category": "cultural",
+      "tags": [
+        "community:international"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27132"
+    },
+    {
+      "slug": "iranian-graduate-students",
+      "name": "Iranian Graduate Students",
+      "category": "graduate",
+      "tags": [
+        "community:heritage"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27114"
+    },
+    {
+      "slug": "italian-society-at-cornell",
+      "name": "Italian Society at Cornell",
+      "category": "cultural",
+      "tags": [
+        "community:heritage"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26796"
+    },
+    {
+      "slug": "jamaican-students-association-at-cornell-university",
+      "name": "Jamaican Students' Association at Cornell University",
+      "category": "cultural",
+      "tags": [
+        "community:heritage"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74050"
+    },
+    {
+      "slug": "japan-us-association",
+      "name": "Japan US Association",
+      "category": "cultural",
+      "tags": [
+        "community:exchange"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27186"
+    },
+    {
+      "slug": "jgsm-black-graduate-business-association",
+      "name": "JGSM - Black Graduate Business Association",
+      "category": "graduate",
+      "tags": [
+        "community:heritage",
+        "service:accessibility"
+      ],
+      "topics": [
+        "community",
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26611"
+    },
+    {
+      "slug": "jgsm-cornell-energy-club",
+      "name": "JGSM - Cornell Energy Club",
+      "category": "graduate",
+      "tags": [],
+      "topics": [
+        "business"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26993"
+    },
+    {
+      "slug": "jgsm-diversity-council",
+      "name": "JGSM - Diversity Council",
+      "category": "campus",
+      "tags": [],
+      "topics": [],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74490"
+    },
+    {
+      "slug": "jgsm-eta-club-at-cornell",
+      "name": "JGSM - ETA Club at Cornell",
+      "category": "graduate",
+      "tags": [
+        "business:startups",
+        "business:finance"
+      ],
+      "topics": [
+        "business"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_55371"
+    },
+    {
+      "slug": "jgsm-family-business-club",
+      "name": "JGSM - Family Business Club",
+      "category": "graduate",
+      "tags": [],
+      "topics": [
+        "business"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27005"
+    },
+    {
+      "slug": "jgsm-greater-china-business-club",
+      "name": "JGSM - Greater China Business Club",
+      "category": "graduate",
+      "tags": [
+        "community:heritage",
+        "community:exchange"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27043"
+    },
+    {
+      "slug": "jgsm-johnson-africa-business-society",
+      "name": "JGSM - Johnson Africa Business Society",
+      "category": "graduate",
+      "tags": [],
+      "topics": [
+        "business",
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27139"
+    },
+    {
+      "slug": "jgsm-johnson-christian-fellowship",
+      "name": "JGSM - Johnson Christian Fellowship",
+      "category": "graduate",
+      "tags": [
+        "community:faith"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27147"
+    },
+    {
+      "slug": "jgsm-johnson-japan-club",
+      "name": "JGSM - Johnson Japan Club",
+      "category": "graduate",
+      "tags": [
+        "community:heritage",
+        "community:languages",
+        "games:food"
+      ],
+      "topics": [
+        "community",
+        "games"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27153"
+    },
+    {
+      "slug": "jgsm-johnson-mba-student-council",
+      "name": "JGSM - Johnson MBA Student Council",
+      "category": "graduate",
+      "tags": [],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27170"
+    },
+    {
+      "slug": "jgsm-johnson-outdoor-ventures-club",
+      "name": "JGSM - Johnson Outdoor Ventures Club",
+      "category": "graduate",
+      "tags": [
+        "wellbeing:outdoors"
+      ],
+      "topics": [
+        "wellbeing"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27167"
+    },
+    {
+      "slug": "jgsm-korean-business-association",
+      "name": "JGSM - Korean Business Association",
+      "category": "graduate",
+      "tags": [
+        "community:heritage"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27191"
+    },
+    {
+      "slug": "jgsm-msba-nyc-program",
+      "name": "JGSM - MSBA NYC Program",
+      "category": "campus",
+      "tags": [],
+      "topics": [],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74503"
+    },
+    {
+      "slug": "jgsm-south-asian-business-club",
+      "name": "JGSM - South Asian Business Club",
+      "category": "graduate",
+      "tags": [
+        "community:heritage"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27420"
+    },
+    {
+      "slug": "jgsm-vc-johnson",
+      "name": "JGSM - VC@Johnson",
+      "category": "graduate",
+      "tags": [
+        "business:finance",
+        "business:startups"
+      ],
+      "topics": [
+        "business"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74161"
+    },
+    {
+      "slug": "jgsm-women-s-management-council",
+      "name": "JGSM - Women's Management Council",
+      "category": "graduate",
+      "tags": [
+        "service:accessibility"
+      ],
+      "topics": [
+        "service",
+        "business",
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27610"
+    },
+    {
+      "slug": "judo-club-at-cornell",
+      "name": "Judo Club at Cornell",
+      "category": "sports",
+      "tags": [
+        "wellbeing:individual-sports"
+      ],
+      "topics": [
+        "wellbeing"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26778"
+    },
+    {
+      "slug": "juggling-club",
+      "name": "Juggling Club",
+      "category": "performing-arts",
+      "tags": [],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27185"
+    },
+    {
+      "slug": "just-about-music-program-house",
+      "name": "Just About Music Program House",
+      "category": "residential",
+      "tags": [
+        "arts:music"
+      ],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26197"
+    },
+    {
+      "slug": "kali-club-at-cornell",
+      "name": "Kali Club at Cornell",
+      "category": "sports",
+      "tags": [
+        "wellbeing:individual-sports"
+      ],
+      "topics": [
+        "wellbeing"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_32566"
+    },
+    {
+      "slug": "kappa-delta",
+      "name": "Kappa Delta",
+      "category": "greek",
+      "tags": [],
+      "topics": [],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_25376"
+    },
+    {
+      "slug": "kessler-scholars",
+      "name": "Kessler Scholars",
+      "category": "campus",
+      "tags": [
+        "service:mentoring"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74087"
+    },
+    {
+      "slug": "klezmer-ensemble-at-cornell-university",
+      "name": "Klezmer Ensemble at Cornell University",
+      "category": "performing-arts",
+      "tags": [
+        "arts:music",
+        "community:heritage"
+      ],
+      "topics": [
+        "arts",
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26907"
+    },
+    {
+      "slug": "korean-american-students-association",
+      "name": "Korean American Students Association",
+      "category": "cultural",
+      "tags": [
+        "community:heritage"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27190"
+    },
+    {
+      "slug": "la-asociaci-n-latina",
+      "name": "La Asociaci\u00f3n Latina",
+      "category": "cultural",
+      "tags": [
+        "community:heritage"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27206"
+    },
+    {
+      "slug": "lambda-pi-chi",
+      "name": "Lambda Pi Chi",
+      "category": "greek",
+      "tags": [],
+      "topics": [],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_25360"
+    },
+    {
+      "slug": "language-resource-center",
+      "name": "Language Resource Center",
+      "category": "campus",
+      "tags": [
+        "community:languages"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_52605"
+    },
+    {
+      "slug": "large-animal-undergraduate-society-at-cornell",
+      "name": "Large Animal Undergraduate Society at Cornell",
+      "category": "pre-professional",
+      "tags": [
+        "science:health"
+      ],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74364"
+    },
+    {
+      "slug": "latino-medical-student-association",
+      "name": "Latino Medical Student Association",
+      "category": "pre-professional",
+      "tags": [
+        "science:health",
+        "community:heritage"
+      ],
+      "topics": [
+        "science",
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74410"
+    },
+    {
+      "slug": "latinx-association-of-pre-laws",
+      "name": "Latinx Association of Pre-laws",
+      "category": "cultural",
+      "tags": [
+        "policy:law",
+        "community:heritage"
+      ],
+      "topics": [
+        "policy",
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_29108"
+    },
+    {
+      "slug": "latinx-student-empowerment",
+      "name": "Latinx Student Empowerment",
+      "category": "campus",
+      "tags": [
+        "community:heritage"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74269"
+    },
+    {
+      "slug": "law-christian-legal-society",
+      "name": "LAW - Christian Legal Society",
+      "category": "graduate",
+      "tags": [
+        "community:faith",
+        "policy:law"
+      ],
+      "topics": [
+        "community",
+        "policy"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26763"
+    },
+    {
+      "slug": "law-cornell-law-review",
+      "name": "LAW - Cornell Law Review",
+      "category": "graduate",
+      "tags": [
+        "policy:law",
+        "media:publications"
+      ],
+      "topics": [
+        "policy",
+        "media"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26792"
+    },
+    {
+      "slug": "law-cornell-law-students-corporate-connect",
+      "name": "LAW - Cornell Law Students Corporate Connect",
+      "category": "graduate",
+      "tags": [
+        "policy:law"
+      ],
+      "topics": [
+        "policy"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_62881"
+    },
+    {
+      "slug": "law-environmental-law-society",
+      "name": "LAW - Environmental Law Society",
+      "category": "graduate",
+      "tags": [
+        "policy:law",
+        "service:sustainability"
+      ],
+      "topics": [
+        "policy",
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26989"
+    },
+    {
+      "slug": "law-intellectual-property-and-technology-students-association",
+      "name": "LAW - Intellectual Property and Technology Students Association",
+      "category": "graduate",
+      "tags": [
+        "policy:law"
+      ],
+      "topics": [
+        "policy"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27130"
+    },
+    {
+      "slug": "law-international-arbitration-society-at-cornell",
+      "name": "LAW - International Arbitration Society at Cornell",
+      "category": "graduate",
+      "tags": [
+        "policy:law"
+      ],
+      "topics": [
+        "policy"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26521"
+    },
+    {
+      "slug": "law-latino-american-law-student-association",
+      "name": "LAW - Latino American Law Student Association",
+      "category": "graduate",
+      "tags": [
+        "policy:law",
+        "community:heritage"
+      ],
+      "topics": [
+        "policy",
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27207"
+    },
+    {
+      "slug": "law-law-and-political-economy-collective",
+      "name": "LAW - Law and Political Economy Collective",
+      "category": "graduate",
+      "tags": [
+        "policy:law",
+        "policy:discussion"
+      ],
+      "topics": [
+        "policy"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_32390"
+    },
+    {
+      "slug": "law-mock-trial",
+      "name": "LAW - Mock Trial",
+      "category": "graduate",
+      "tags": [
+        "policy:law"
+      ],
+      "topics": [
+        "policy"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26794"
+    },
+    {
+      "slug": "law-muslim-law-student-association",
+      "name": "LAW - Muslim Law Student Association",
+      "category": "graduate",
+      "tags": [
+        "community:faith"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_49032"
+    },
+    {
+      "slug": "law-national-lawyers-guild",
+      "name": "LAW - National Lawyers Guild",
+      "category": "graduate",
+      "tags": [
+        "policy:law",
+        "service:accessibility"
+      ],
+      "topics": [
+        "policy",
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27299"
+    },
+    {
+      "slug": "law-native-american-law-student-association",
+      "name": "LAW - Native American Law Student Association",
+      "category": "graduate",
+      "tags": [
+        "policy:law",
+        "community:heritage"
+      ],
+      "topics": [
+        "policy",
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27291"
+    },
+    {
+      "slug": "law-public-interest-law-union",
+      "name": "LAW - Public Interest Law Union",
+      "category": "graduate",
+      "tags": [
+        "policy:law"
+      ],
+      "topics": [
+        "policy"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27355"
+    },
+    {
+      "slug": "law-society-of-wine-and-jurisprudence",
+      "name": "LAW - Society of Wine and Jurisprudence",
+      "category": "graduate",
+      "tags": [
+        "policy:law",
+        "games:food"
+      ],
+      "topics": [
+        "policy",
+        "games"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27521"
+    },
+    {
+      "slug": "law-sports-and-entertainment-law-society",
+      "name": "LAW - Sports and Entertainment Law Society",
+      "category": "graduate",
+      "tags": [
+        "policy:law"
+      ],
+      "topics": [
+        "policy"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27459"
+    },
+    {
+      "slug": "learning-strategies-center",
+      "name": "Learning Strategies Center",
+      "category": "campus",
+      "tags": [],
+      "topics": [],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_52604"
+    },
+    {
+      "slug": "lifted-at-cornell",
+      "name": "Lifted at Cornell",
+      "category": "service",
+      "tags": [
+        "service:volunteering"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26908"
+    },
+    {
+      "slug": "line-dancing-club-at-cornell",
+      "name": "Line Dancing Club at Cornell",
+      "category": "performing-arts",
+      "tags": [
+        "arts:dance"
+      ],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74024"
+    },
+    {
+      "slug": "linguistics-circle-at-cornell",
+      "name": "Linguistics Circle at Cornell",
+      "category": "graduate",
+      "tags": [],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26788"
+    },
+    {
+      "slug": "litera-ukrainian-educational-outreach",
+      "name": "Litera: Ukrainian Educational Outreach",
+      "category": "service",
+      "tags": [
+        "service:mentoring"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_73964"
+    },
+    {
+      "slug": "literary-society-at-cornell-university",
+      "name": "Literary Society at Cornell University",
+      "category": "academic",
+      "tags": [
+        "media:writing"
+      ],
+      "topics": [
+        "media"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_28170"
+    },
+    {
+      "slug": "low-rises-6-7",
+      "name": "Low Rises 6 & 7",
+      "category": "residential",
+      "tags": [],
+      "topics": [],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_25044"
+    },
+    {
+      "slug": "mapping-society-at-cornell",
+      "name": "Mapping Society at Cornell",
+      "category": "academic",
+      "tags": [],
+      "topics": [
+        "technology",
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27280"
+    },
+    {
+      "slug": "marginalia-the-cornell-undergraduate-poetry-review",
+      "name": "Marginalia: the Cornell Undergraduate Poetry Review",
+      "category": "media",
+      "tags": [
+        "media:writing",
+        "media:publications"
+      ],
+      "topics": [
+        "media"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27243"
+    },
+    {
+      "slug": "materials-society-at-cornell",
+      "name": "Materials Society at Cornell",
+      "category": "academic",
+      "tags": [
+        "science:chemistry"
+      ],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26807"
+    },
+    {
+      "slug": "mediocre-melodies",
+      "name": "Mediocre Melodies",
+      "category": "performing-arts",
+      "tags": [
+        "arts:music"
+      ],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27235"
+    },
+    {
+      "slug": "men-of-last-call",
+      "name": "Men of Last Call",
+      "category": "performing-arts",
+      "tags": [
+        "arts:music"
+      ],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27209"
+    },
+    {
+      "slug": "mexican-students-association",
+      "name": "Mexican Students Association",
+      "category": "cultural",
+      "tags": [
+        "community:heritage",
+        "policy:civic"
+      ],
+      "topics": [
+        "community",
+        "policy"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_64283"
+    },
+    {
+      "slug": "middle-eastern-music-ensemble-at-cornell",
+      "name": "Middle Eastern Music Ensemble at Cornell",
+      "category": "performing-arts",
+      "tags": [
+        "arts:music"
+      ],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26802"
+    },
+    {
+      "slug": "milstein-program-in-technology-humanity",
+      "name": "Milstein Program in Technology & Humanity",
+      "category": "campus",
+      "tags": [],
+      "topics": [],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74293"
+    },
+    {
+      "slug": "minds-matter-at-cornell",
+      "name": "Minds Matter at Cornell",
+      "category": "service",
+      "tags": [
+        "wellbeing:mindfulness",
+        "service:health-outreach"
+      ],
+      "topics": [
+        "wellbeing",
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26805"
+    },
+    {
+      "slug": "minority-animal-science-students",
+      "name": "Minority Animal Science Students",
+      "category": "pre-professional",
+      "tags": [
+        "science:biology",
+        "service:accessibility"
+      ],
+      "topics": [
+        "science",
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27246"
+    },
+    {
+      "slug": "minority-industrial-and-labor-relations-student-organization",
+      "name": "Minority Industrial and Labor Relations Student Organization",
+      "category": "cultural",
+      "tags": [
+        "community:heritage"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_28035"
+    },
+    {
+      "slug": "mixed-at-cornell",
+      "name": "MiXed at Cornell",
+      "category": "cultural",
+      "tags": [
+        "community:heritage"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27270"
+    },
+    {
+      "slug": "msba-data-science-club-at-cornell",
+      "name": "MSBA Data Science Club at Cornell",
+      "category": "graduate",
+      "tags": [
+        "technology:ai-data"
+      ],
+      "topics": [
+        "technology"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74413"
+    },
+    {
+      "slug": "multicultural-community-fueled-activities-board",
+      "name": "Multicultural Community-Fueled Activities Board",
+      "category": "campus",
+      "tags": [
+        "community:heritage"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27250"
+    },
+    {
+      "slug": "multicultural-greek-and-fraternal-council",
+      "name": "Multicultural Greek and Fraternal Council",
+      "category": "greek",
+      "tags": [
+        "community:heritage"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_32745"
+    },
+    {
+      "slug": "music-graduate-association",
+      "name": "Music Graduate Association",
+      "category": "graduate",
+      "tags": [
+        "arts:music"
+      ],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27347"
+    },
+    {
+      "slug": "muslim-professional-association",
+      "name": "Muslim Professional Association",
+      "category": "religious",
+      "tags": [
+        "community:faith"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74226"
+    },
+    {
+      "slug": "national-alliance-on-mental-illness-at-cornell",
+      "name": "National Alliance on Mental Illness at Cornell",
+      "category": "service",
+      "tags": [
+        "wellbeing:mindfulness",
+        "service:accessibility"
+      ],
+      "topics": [
+        "wellbeing",
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74381"
+    },
+    {
+      "slug": "national-society-of-black-engineers-at-cornell-university",
+      "name": "National Society of Black Engineers at Cornell University",
+      "category": "pre-professional",
+      "tags": [
+        "service:accessibility"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27307"
+    },
+    {
+      "slug": "naturerx",
+      "name": "NatureRX",
+      "category": "interest",
+      "tags": [
+        "wellbeing:outdoors",
+        "wellbeing:mindfulness"
+      ],
+      "topics": [
+        "wellbeing"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_62512"
+    },
+    {
+      "slug": "nepalese-student-association-at-cornell",
+      "name": "Nepalese Student Association at Cornell",
+      "category": "cultural",
+      "tags": [
+        "community:heritage"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74103"
+    },
+    {
+      "slug": "nigerian-students-association",
+      "name": "Nigerian Students Association",
+      "category": "cultural",
+      "tags": [
+        "community:heritage"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27306"
+    },
+    {
+      "slug": "nomas-cornell",
+      "name": "NOMAS: Cornell",
+      "category": "pre-professional",
+      "tags": [
+        "arts:visual-design",
+        "service:accessibility"
+      ],
+      "topics": [
+        "arts",
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27302"
+    },
+    {
+      "slug": "nordic-ski-racing-at-cornell",
+      "name": "Nordic Ski Racing at Cornell",
+      "category": "sports",
+      "tags": [
+        "wellbeing:individual-sports"
+      ],
+      "topics": [
+        "wellbeing"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27303"
+    },
+    {
+      "slug": "nothing-but-treble",
+      "name": "Nothing But Treble",
+      "category": "performing-arts",
+      "tags": [
+        "arts:music"
+      ],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27294"
+    },
+    {
+      "slug": "nutrition-graduate-student-organization",
+      "name": "Nutrition Graduate Student Organization",
+      "category": "graduate",
+      "tags": [],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27297"
+    },
+    {
+      "slug": "office-of-inclusion-and-student-engagement",
+      "name": "Office of Inclusion and Student Engagement",
+      "category": "campus",
+      "tags": [
+        "service:accessibility"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74058"
+    },
+    {
+      "slug": "office-of-postdoctoral-affairs",
+      "name": "Office of Postdoctoral Affairs",
+      "category": "campus",
+      "tags": [],
+      "topics": [],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74470"
+    },
+    {
+      "slug": "office-of-university-commencement-events",
+      "name": "Office of\u00a0University\u00a0Commencement Events",
+      "category": "campus",
+      "tags": [],
+      "topics": [],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74332"
+    },
+    {
+      "slug": "open-orchestra-at-cornell",
+      "name": "Open Orchestra at Cornell",
+      "category": "performing-arts",
+      "tags": [
+        "arts:music"
+      ],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26829"
+    },
+    {
+      "slug": "optica-cornell-student-chapter",
+      "name": "Optica Cornell Student Chapter",
+      "category": "pre-professional",
+      "tags": [
+        "science:physics"
+      ],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74134"
+    },
+    {
+      "slug": "organization-for-afghan-students",
+      "name": "Organization for Afghan Students",
+      "category": "cultural",
+      "tags": [
+        "community:heritage"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_67350"
+    },
+    {
+      "slug": "orthodox-christian-fellowship",
+      "name": "Orthodox Christian Fellowship",
+      "category": "religious",
+      "tags": [
+        "community:faith"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27313"
+    },
+    {
+      "slug": "outing-club-at-cornell",
+      "name": "Outing Club at Cornell",
+      "category": "sports",
+      "tags": [
+        "wellbeing:outdoors"
+      ],
+      "topics": [
+        "wellbeing"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26813"
+    },
+    {
+      "slug": "pan-african-muslim-student-association",
+      "name": "Pan-African Muslim Student Association",
+      "category": "cultural",
+      "tags": [
+        "community:heritage",
+        "community:faith"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_55370"
+    },
+    {
+      "slug": "pandora-dance-troupe",
+      "name": "Pandora Dance Troupe",
+      "category": "performing-arts",
+      "tags": [
+        "arts:dance"
+      ],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27333"
+    },
+    {
+      "slug": "pangea-club-at-cornell",
+      "name": "Pangea Club at Cornell",
+      "category": "academic",
+      "tags": [
+        "science:environment"
+      ],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_62883"
+    },
+    {
+      "slug": "pants-improv-comedy",
+      "name": "Pants Improv Comedy",
+      "category": "performing-arts",
+      "tags": [
+        "arts:theater"
+      ],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27353"
+    },
+    {
+      "slug": "parkinson-s-pals",
+      "name": "Parkinson's Pals",
+      "category": "service",
+      "tags": [
+        "science:health",
+        "service:volunteering"
+      ],
+      "topics": [
+        "science",
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_72093"
+    },
+    {
+      "slug": "patch-pre-professional-association-toward-careers-in-health",
+      "name": "PATCH - Pre-Professional Association Toward Careers in Health",
+      "category": "pre-professional",
+      "tags": [
+        "science:health"
+      ],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27334"
+    },
+    {
+      "slug": "persian-students-organization",
+      "name": "Persian Students Organization",
+      "category": "cultural",
+      "tags": [
+        "community:heritage"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_28044"
+    },
+    {
+      "slug": "phi-alpha-delta-pre-law-fraternity",
+      "name": "Phi Alpha Delta Pre-Law Fraternity",
+      "category": "greek",
+      "tags": [
+        "policy:law"
+      ],
+      "topics": [
+        "policy"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27328"
+    },
+    {
+      "slug": "pi-alpha-xi",
+      "name": "Pi Alpha Xi",
+      "category": "greek",
+      "tags": [],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_32340"
+    },
+    {
+      "slug": "pi-beta-phi",
+      "name": "Pi Beta Phi",
+      "category": "greek",
+      "tags": [
+        "service:volunteering"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_25380"
+    },
+    {
+      "slug": "plant-pathology-graduate-student-association",
+      "name": "Plant Pathology Graduate Student Association",
+      "category": "graduate",
+      "tags": [
+        "science:biology"
+      ],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27063"
+    },
+    {
+      "slug": "prison-reform-and-education-project-prep",
+      "name": "Prison Reform and Education Project (PREP)",
+      "category": "service",
+      "tags": [
+        "policy:law",
+        "service:accessibility"
+      ],
+      "topics": [
+        "policy",
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27369"
+    },
+    {
+      "slug": "project-hope-at-cornell",
+      "name": "Project Hope at Cornell",
+      "category": "service",
+      "tags": [
+        "service:mentoring"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27371"
+    },
+    {
+      "slug": "prospect-of-whitby",
+      "name": "Prospect of Whitby",
+      "category": "residential",
+      "tags": [],
+      "topics": [],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27375"
+    },
+    {
+      "slug": "psi-chi-the-international-honors-society-in-psychology",
+      "name": "Psi Chi the International Honors Society in Psychology",
+      "category": "greek",
+      "tags": [],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27379"
+    },
+    {
+      "slug": "qgrads",
+      "name": "QGrads",
+      "category": "graduate",
+      "tags": [
+        "community:heritage"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27323"
+    },
+    {
+      "slug": "qstem",
+      "name": "qSTEM",
+      "category": "cultural",
+      "tags": [
+        "community:heritage",
+        "service:accessibility"
+      ],
+      "topics": [
+        "community",
+        "service",
+        "science",
+        "technology"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_50431"
+    },
+    {
+      "slug": "quant-fund-at-cornell",
+      "name": "Quant Fund at Cornell",
+      "category": "pre-professional",
+      "tags": [
+        "business:finance",
+        "technology:ai-data"
+      ],
+      "topics": [
+        "business",
+        "technology"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_55480"
+    },
+    {
+      "slug": "quisqueya-dominican-students-association",
+      "name": "Quisqueya: Dominican Students' Association",
+      "category": "service",
+      "tags": [
+        "community:heritage"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27388"
+    },
+    {
+      "slug": "reach-raising-education-attainment-challenge",
+      "name": "REACH - Raising Education Attainment Challenge",
+      "category": "service",
+      "tags": [
+        "service:mentoring",
+        "service:volunteering"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27393"
+    },
+    {
+      "slug": "residence-hall-association",
+      "name": "Residence Hall Association",
+      "category": "residential",
+      "tags": [],
+      "topics": [],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27412"
+    },
+    {
+      "slug": "residential-life-scl",
+      "name": "Residential Life, SCL",
+      "category": "campus",
+      "tags": [],
+      "topics": [],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_24006"
+    },
+    {
+      "slug": "residential-sustainability-leaders",
+      "name": "Residential Sustainability Leaders",
+      "category": "service",
+      "tags": [
+        "service:sustainability"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_32766"
+    },
+    {
+      "slug": "ring-of-steel-ithaca",
+      "name": "Ring of Steel: Ithaca",
+      "category": "performing-arts",
+      "tags": [
+        "arts:theater"
+      ],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27410"
+    },
+    {
+      "slug": "romanian-student-association-at-cornell",
+      "name": "Romanian Student Association at Cornell",
+      "category": "cultural",
+      "tags": [
+        "community:heritage",
+        "community:international"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74341"
+    },
+    {
+      "slug": "rotaract",
+      "name": "Rotaract",
+      "category": "service",
+      "tags": [
+        "service:volunteering"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27411"
+    },
+    {
+      "slug": "russian-language-program",
+      "name": "Russian Language Program",
+      "category": "campus",
+      "tags": [],
+      "topics": [],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74510"
+    },
+    {
+      "slug": "sabor-latino-dance-ensemble",
+      "name": "Sabor Latino Dance Ensemble",
+      "category": "performing-arts",
+      "tags": [
+        "arts:dance",
+        "community:heritage"
+      ],
+      "topics": [
+        "arts",
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27421"
+    },
+    {
+      "slug": "saudi-students-association",
+      "name": "Saudi Students Association",
+      "category": "graduate",
+      "tags": [
+        "community:heritage"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27435"
+    },
+    {
+      "slug": "scholars-working-ambitiously-to-graduate",
+      "name": "Scholars Working Ambitiously to Graduate",
+      "category": "service",
+      "tags": [
+        "service:mentoring",
+        "community:heritage"
+      ],
+      "topics": [
+        "service",
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27519"
+    },
+    {
+      "slug": "school-of-civil-environmental-engineering",
+      "name": "School of Civil & Environmental Engineering",
+      "category": "campus",
+      "tags": [
+        "science:environment",
+        "service:sustainability"
+      ],
+      "topics": [
+        "science",
+        "service"
+      ],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74182"
+    },
+    {
+      "slug": "science-olympiad-at-cornell",
+      "name": "Science Olympiad at Cornell",
+      "category": "service",
+      "tags": [
+        "service:mentoring"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27445"
+    },
+    {
+      "slug": "shake-ultimate",
+      "name": "Shake Ultimate",
+      "category": "sports",
+      "tags": [
+        "wellbeing:team-sports"
+      ],
+      "topics": [
+        "wellbeing"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27472"
+    },
+    {
+      "slug": "shimtah-at-cornell",
+      "name": "Shimtah at Cornell",
+      "category": "performing-arts",
+      "tags": [
+        "arts:music",
+        "community:heritage"
+      ],
+      "topics": [
+        "arts",
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27476"
+    },
+    {
+      "slug": "sigma-lambda-upsilon",
+      "name": "Sigma Lambda Upsilon",
+      "category": "greek",
+      "tags": [],
+      "topics": [],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_25367"
+    },
+    {
+      "slug": "ski-and-snowboard-club-at-cornell",
+      "name": "Ski and Snowboard Club at Cornell",
+      "category": "sports",
+      "tags": [
+        "wellbeing:individual-sports"
+      ],
+      "topics": [
+        "wellbeing"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26870"
+    },
+    {
+      "slug": "smith-family-business-initiative",
+      "name": "Smith Family Business Initiative",
+      "category": "campus",
+      "tags": [],
+      "topics": [
+        "business"
+      ],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_72896"
+    },
+    {
+      "slug": "snodgrass-and-wigglesworth-cornell-undergraduate-entomology-club",
+      "name": "Snodgrass and Wigglesworth - Cornell Undergraduate Entomology Club",
+      "category": "academic",
+      "tags": [
+        "science:biology"
+      ],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27491"
+    },
+    {
+      "slug": "social-enterprise-group-at-cornell",
+      "name": "Social Enterprise Group at Cornell",
+      "category": "pre-professional",
+      "tags": [
+        "business:consulting"
+      ],
+      "topics": [
+        "business"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27457"
+    },
+    {
+      "slug": "society-for-natural-resources-conservation",
+      "name": "Society for Natural Resources Conservation",
+      "category": "service",
+      "tags": [
+        "service:sustainability",
+        "science:environment"
+      ],
+      "topics": [
+        "service",
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27492"
+    },
+    {
+      "slug": "society-of-hispanic-professional-engineers",
+      "name": "Society of Hispanic Professional Engineers",
+      "category": "cultural",
+      "tags": [
+        "service:accessibility"
+      ],
+      "topics": [
+        "service",
+        "technology",
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26837"
+    },
+    {
+      "slug": "sociology-graduate-student-association",
+      "name": "Sociology Graduate Student Association",
+      "category": "graduate",
+      "tags": [],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27495"
+    },
+    {
+      "slug": "sounds-of-spirit-at-cornell",
+      "name": "Sounds of Spirit at Cornell",
+      "category": "performing-arts",
+      "tags": [
+        "arts:music",
+        "community:faith"
+      ],
+      "topics": [
+        "arts",
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74346"
+    },
+    {
+      "slug": "south-asian-business-association",
+      "name": "South Asian Business Association",
+      "category": "cultural",
+      "tags": [
+        "community:heritage",
+        "service:mentoring"
+      ],
+      "topics": [
+        "community",
+        "service",
+        "business"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_67710"
+    },
+    {
+      "slug": "south-asian-council",
+      "name": "South Asian Council",
+      "category": "cultural",
+      "tags": [
+        "community:heritage"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27422"
+    },
+    {
+      "slug": "splash-at-cornell",
+      "name": "Splash at Cornell",
+      "category": "service",
+      "tags": [
+        "service:mentoring"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27505"
+    },
+    {
+      "slug": "sport-taekwondo-at-cornell",
+      "name": "Sport Taekwondo at Cornell",
+      "category": "sports",
+      "tags": [
+        "wellbeing:individual-sports"
+      ],
+      "topics": [
+        "wellbeing"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27526"
+    },
+    {
+      "slug": "student-campus-life",
+      "name": "Student & Campus Life",
+      "category": "campus",
+      "tags": [],
+      "topics": [],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_49282"
+    },
+    {
+      "slug": "student-programming-council",
+      "name": "Student Programming Council",
+      "category": "campus",
+      "tags": [],
+      "topics": [],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_72703"
+    },
+    {
+      "slug": "students-against-the-sexual-solicitation-of-youth",
+      "name": "Students Against the Sexual Solicitation of Youth",
+      "category": "service",
+      "tags": [
+        "service:accessibility"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27434"
+    },
+    {
+      "slug": "students-for-animals-in-shelters",
+      "name": "Students for Animals in Shelters",
+      "category": "service",
+      "tags": [
+        "service:volunteering"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_73991"
+    },
+    {
+      "slug": "students-for-early-college-access",
+      "name": "Students for Early College Access",
+      "category": "service",
+      "tags": [
+        "service:mentoring"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74283"
+    },
+    {
+      "slug": "students-for-justice-in-palestine-at-cornell",
+      "name": "Students for Justice in Palestine at Cornell",
+      "category": "political",
+      "tags": [
+        "policy:organizing"
+      ],
+      "topics": [
+        "policy"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27485"
+    },
+    {
+      "slug": "studio-photography-collective",
+      "name": "Studio: Photography Collective",
+      "category": "media",
+      "tags": [
+        "media:film-photo",
+        "media:publications"
+      ],
+      "topics": [
+        "media"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74114"
+    },
+    {
+      "slug": "sunrise-cornell-chapter",
+      "name": "Sunrise Cornell Chapter",
+      "category": "political",
+      "tags": [
+        "service:sustainability",
+        "policy:organizing"
+      ],
+      "topics": [
+        "service",
+        "policy"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74423"
+    },
+    {
+      "slug": "synapsis",
+      "name": "Synapsis",
+      "category": "graduate",
+      "tags": [
+        "science:biology"
+      ],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27524"
+    },
+    {
+      "slug": "tamil-sangam-of-cornell",
+      "name": "Tamil Sangam of Cornell",
+      "category": "cultural",
+      "tags": [
+        "community:heritage"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_48148"
+    },
+    {
+      "slug": "tarana-south-asian-a-cappella",
+      "name": "Tarana South Asian A Cappella",
+      "category": "performing-arts",
+      "tags": [
+        "arts:music",
+        "community:heritage"
+      ],
+      "topics": [
+        "arts",
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27530"
+    },
+    {
+      "slug": "tatkon-center-for-new-students",
+      "name": "Tatkon Center for New Students",
+      "category": "campus",
+      "tags": [],
+      "topics": [],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_35399"
+    },
+    {
+      "slug": "teatime-at-cornell",
+      "name": "TeaTime at Cornell",
+      "category": "interest",
+      "tags": [
+        "games:food"
+      ],
+      "topics": [
+        "games"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74402"
+    },
+    {
+      "slug": "tedxcornell",
+      "name": "TEDxCornell",
+      "category": "campus",
+      "tags": [],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27537"
+    },
+    {
+      "slug": "the-callbaxx-a-cappella",
+      "name": "The CallbaXX a Cappella",
+      "category": "performing-arts",
+      "tags": [
+        "arts:music"
+      ],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26667"
+    },
+    {
+      "slug": "the-centers-for-student-equity-empowerment-and-belonging",
+      "name": "The Centers for Student Equity, Empowerment, and Belonging",
+      "category": "campus",
+      "tags": [],
+      "topics": [],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_59756"
+    },
+    {
+      "slug": "the-cornell-store",
+      "name": "The Cornell Store",
+      "category": "campus",
+      "tags": [],
+      "topics": [],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_68853"
+    },
+    {
+      "slug": "the-department-of-history",
+      "name": "The Department of History",
+      "category": "campus",
+      "tags": [],
+      "topics": [],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74508"
+    },
+    {
+      "slug": "the-heartbeat-at-cornell",
+      "name": "The HeARTbeat at Cornell",
+      "category": "media",
+      "tags": [
+        "media:publications",
+        "science:health"
+      ],
+      "topics": [
+        "media",
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74017"
+    },
+    {
+      "slug": "the-high-rises-jameson-hall-and-high-rise-5",
+      "name": "The High Rises: Jameson Hall and High Rise 5",
+      "category": "residential",
+      "tags": [],
+      "topics": [],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_25040"
+    },
+    {
+      "slug": "the-insurance-club-at-cornell",
+      "name": "The Insurance Club at Cornell",
+      "category": "pre-professional",
+      "tags": [],
+      "topics": [
+        "business"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74365"
+    },
+    {
+      "slug": "the-national-association-for-the-advancement-of-colored-people-cornell-chapter",
+      "name": "The National Association for the Advancement of Colored People, Cornell Chapter",
+      "category": "service",
+      "tags": [
+        "service:accessibility"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74509"
+    },
+    {
+      "slug": "the-shakespeare-troupe-at-cornell",
+      "name": "The Shakespeare Troupe at Cornell",
+      "category": "performing-arts",
+      "tags": [
+        "arts:theater"
+      ],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_28012"
+    },
+    {
+      "slug": "the-students-of-anabel-s-grocery",
+      "name": "The Students of Anabel's Grocery",
+      "category": "service",
+      "tags": [
+        "games:food",
+        "service:volunteering"
+      ],
+      "topics": [
+        "games",
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26559"
+    },
+    {
+      "slug": "the-undergraduate-student-chapter-for-the-center-of-health-equity-at-cornell",
+      "name": "The Undergraduate Student Chapter for the Center of Health Equity at Cornell",
+      "category": "service",
+      "tags": [
+        "science:health",
+        "service:health-outreach"
+      ],
+      "topics": [
+        "science",
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_28207"
+    },
+    {
+      "slug": "the-wardrobe",
+      "name": "The Wardrobe",
+      "category": "service",
+      "tags": [
+        "service:volunteering"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27596"
+    },
+    {
+      "slug": "the-wildlife-society-student-chapter-at-cornell-university",
+      "name": "The Wildlife Society Student Chapter at Cornell University",
+      "category": "academic",
+      "tags": [
+        "science:biology",
+        "service:sustainability"
+      ],
+      "topics": [
+        "science",
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27604"
+    },
+    {
+      "slug": "the-yellow-paint-society",
+      "name": "The Yellow Paint Society",
+      "category": "performing-arts",
+      "tags": [
+        "arts:visual-design",
+        "wellbeing:mindfulness"
+      ],
+      "topics": [
+        "arts",
+        "wellbeing"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_28169"
+    },
+    {
+      "slug": "touchtones-all-female-a-cappella",
+      "name": "Touchtones All Female A Cappella",
+      "category": "performing-arts",
+      "tags": [
+        "arts:music"
+      ],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27554"
+    },
+    {
+      "slug": "tropical-biology-conservation-graduate-student-association",
+      "name": "Tropical Biology & Conservation - Graduate Student Association",
+      "category": "graduate",
+      "tags": [
+        "science:biology",
+        "service:sustainability"
+      ],
+      "topics": [
+        "science",
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27531"
+    },
+    {
+      "slug": "tst-boces-career-skills-at-cornell",
+      "name": "TST BOCES Career Skills at Cornell",
+      "category": "service",
+      "tags": [
+        "service:mentoring",
+        "service:accessibility"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26628"
+    },
+    {
+      "slug": "ujamaa-residential-college",
+      "name": "Ujamaa Residential College",
+      "category": "residential",
+      "tags": [
+        "community:heritage"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": false,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_25035"
+    },
+    {
+      "slug": "ukulele-club-at-cornell-university",
+      "name": "Ukulele Club at Cornell University",
+      "category": "performing-arts",
+      "tags": [
+        "arts:music"
+      ],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26927"
+    },
+    {
+      "slug": "undergraduate-historical-society-at-cornell",
+      "name": "Undergraduate Historical Society at Cornell",
+      "category": "academic",
+      "tags": [],
+      "topics": [],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26766"
+    },
+    {
+      "slug": "undergraduate-human-capital-association",
+      "name": "Undergraduate Human Capital Association",
+      "category": "pre-professional",
+      "tags": [],
+      "topics": [
+        "business"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27478"
+    },
+    {
+      "slug": "undergraduate-mathematics-club-at-cornell",
+      "name": "Undergraduate Mathematics Club at Cornell",
+      "category": "academic",
+      "tags": [],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27247"
+    },
+    {
+      "slug": "undergraduates-in-linguistics-at-cornell",
+      "name": "Undergraduates in Linguistics at Cornell",
+      "category": "academic",
+      "tags": [],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27568"
+    },
+    {
+      "slug": "united-way-club-at-cornell",
+      "name": "United Way Club at Cornell",
+      "category": "service",
+      "tags": [
+        "service:volunteering"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_71996"
+    },
+    {
+      "slug": "vet-american-association-of-bovine-practitioners",
+      "name": "VET - American Association of Bovine Practitioners",
+      "category": "graduate",
+      "tags": [
+        "science:health"
+      ],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27577"
+    },
+    {
+      "slug": "vet-american-society-of-laboratory-animal-medicine-student-chapter",
+      "name": "VET - American Society of Laboratory Animal Medicine, Student Chapter",
+      "category": "graduate",
+      "tags": [
+        "science:health"
+      ],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27204"
+    },
+    {
+      "slug": "vet-dance-collective",
+      "name": "VET - Dance Collective",
+      "category": "graduate",
+      "tags": [
+        "arts:dance"
+      ],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26894"
+    },
+    {
+      "slug": "vet-dermatology-club",
+      "name": "VET - Dermatology Club",
+      "category": "graduate",
+      "tags": [
+        "science:health"
+      ],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74442"
+    },
+    {
+      "slug": "vet-first-generation-low-income-veterinary-student-association",
+      "name": "VET - First Generation Low Income Veterinary Student Association",
+      "category": "graduate",
+      "tags": [
+        "service:accessibility"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74388"
+    },
+    {
+      "slug": "vet-latinx-veterinary-medical-association-at-cornell-student-chapter",
+      "name": "VET - Latinx Veterinary Medical Association at Cornell Student Chapter",
+      "category": "graduate",
+      "tags": [
+        "community:heritage",
+        "service:accessibility"
+      ],
+      "topics": [
+        "community",
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_32744"
+    },
+    {
+      "slug": "vet-pet-loss-support-hotline",
+      "name": "VET - Pet Loss Support Hotline",
+      "category": "graduate",
+      "tags": [
+        "wellbeing:mindfulness"
+      ],
+      "topics": [
+        "wellbeing"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27359"
+    },
+    {
+      "slug": "vet-pride-student-vmc-cornell-broad-spectrum",
+      "name": "VET - Pride Student VMC Cornell (Broad Spectrum)",
+      "category": "graduate",
+      "tags": [
+        "community:heritage",
+        "service:accessibility"
+      ],
+      "topics": [
+        "community",
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_32789"
+    },
+    {
+      "slug": "vet-psychopaths-american-college-of-veterinary-pathologists",
+      "name": "VET - Psychopaths: American College of Veterinary Pathologists",
+      "category": "graduate",
+      "tags": [
+        "science:health"
+      ],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27382"
+    },
+    {
+      "slug": "vet-society-for-veterinary-ophthalmology",
+      "name": "VET - Society for Veterinary Ophthalmology",
+      "category": "graduate",
+      "tags": [
+        "science:health"
+      ],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27915"
+    },
+    {
+      "slug": "vet-southside-healthy-pet-clinic",
+      "name": "VET - Southside Healthy Pet Clinic",
+      "category": "graduate",
+      "tags": [
+        "science:health",
+        "service:health-outreach"
+      ],
+      "topics": [
+        "science",
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_73961"
+    },
+    {
+      "slug": "vet-sports-medicine-club",
+      "name": "VET - Sports Medicine Club",
+      "category": "graduate",
+      "tags": [
+        "science:health"
+      ],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26964"
+    },
+    {
+      "slug": "vet-student-chapter-of-the-national-association-for-black-veterinarians-at-corne",
+      "name": "VET - Student Chapter of the National Association for Black Veterinarians at Cornell",
+      "category": "graduate",
+      "tags": [
+        "community:heritage",
+        "service:accessibility"
+      ],
+      "topics": [
+        "community",
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_48551"
+    },
+    {
+      "slug": "vet-student-veterinary-emergency-and-critical-care-society",
+      "name": "VET - Student Veterinary Emergency and Critical Care Society",
+      "category": "graduate",
+      "tags": [
+        "science:health"
+      ],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27518"
+    },
+    {
+      "slug": "vet-surgery-club",
+      "name": "VET - Surgery Club",
+      "category": "graduate",
+      "tags": [
+        "science:health"
+      ],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27516"
+    },
+    {
+      "slug": "vet-veterinarians-as-one-inclusive-community-for-empowerment",
+      "name": "VET - Veterinarians as One Inclusive Community for Empowerment",
+      "category": "graduate",
+      "tags": [
+        "service:accessibility"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27591"
+    },
+    {
+      "slug": "vet-veterinary-internal-medicine-the-student-chapter",
+      "name": "VET - Veterinary Internal Medicine the Student Chapter",
+      "category": "graduate",
+      "tags": [
+        "science:health"
+      ],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27441"
+    },
+    {
+      "slug": "vet-veterinary-one-health-association",
+      "name": "VET - Veterinary One Health Association",
+      "category": "graduate",
+      "tags": [
+        "science:health"
+      ],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27588"
+    },
+    {
+      "slug": "vet-veterinary-players",
+      "name": "VET - Veterinary Players",
+      "category": "graduate",
+      "tags": [
+        "arts:theater"
+      ],
+      "topics": [
+        "arts"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27582"
+    },
+    {
+      "slug": "vet-veterinary-radiology-club-at-cornell-university",
+      "name": "VET - Veterinary Radiology Club at Cornell University",
+      "category": "graduate",
+      "tags": [
+        "science:health"
+      ],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26931"
+    },
+    {
+      "slug": "vet-wildlife-disease-association-student-chapter",
+      "name": "VET - Wildlife Disease Association Student Chapter",
+      "category": "graduate",
+      "tags": [
+        "science:health",
+        "science:biology"
+      ],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27448"
+    },
+    {
+      "slug": "vet-world-aquatic-veterinary-medical-association",
+      "name": "VET - World Aquatic Veterinary Medical Association",
+      "category": "graduate",
+      "tags": [
+        "science:health"
+      ],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26895"
+    },
+    {
+      "slug": "vietnamese-student-association",
+      "name": "Vietnamese Student Association",
+      "category": "cultural",
+      "tags": [
+        "community:heritage"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26936"
+    },
+    {
+      "slug": "viticulture-and-enology-club-cornell-university",
+      "name": "Viticulture and Enology Club, Cornell University",
+      "category": "academic",
+      "tags": [
+        "science:biology",
+        "games:food"
+      ],
+      "topics": [
+        "science",
+        "games"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26929"
+    },
+    {
+      "slug": "willard-straight-hall-student-union-board-sub",
+      "name": "Willard Straight Hall Student Union Board (SUB)",
+      "category": "campus",
+      "tags": [],
+      "topics": [],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27614"
+    },
+    {
+      "slug": "women-in-chemistry",
+      "name": "Women in Chemistry",
+      "category": "academic",
+      "tags": [
+        "science:chemistry"
+      ],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_72456"
+    },
+    {
+      "slug": "women-in-healthcare-leadership",
+      "name": "Women in Healthcare Leadership",
+      "category": "graduate",
+      "tags": [
+        "science:health"
+      ],
+      "topics": [
+        "science"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_64321"
+    },
+    {
+      "slug": "women-leaders-of-color",
+      "name": "Women Leaders of Color",
+      "category": "cultural",
+      "tags": [
+        "community:heritage",
+        "service:mentoring"
+      ],
+      "topics": [
+        "community",
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_65179"
+    },
+    {
+      "slug": "women-of-color-athletics",
+      "name": "Women of Color Athletics",
+      "category": "cultural",
+      "tags": [
+        "community:heritage"
+      ],
+      "topics": [
+        "community"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_32755"
+    },
+    {
+      "slug": "women-s-club-water-polo-at-cornell",
+      "name": "Women's Club Water Polo at Cornell",
+      "category": "sports",
+      "tags": [
+        "wellbeing:team-sports"
+      ],
+      "topics": [
+        "wellbeing"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26944"
+    },
+    {
+      "slug": "women-s-planning-forum",
+      "name": "Women's Planning Forum",
+      "category": "graduate",
+      "tags": [
+        "service:accessibility"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27613"
+    },
+    {
+      "slug": "youth-outreach-undergraduates-reshaping-success",
+      "name": "Youth Outreach Undergraduates Reshaping Success",
+      "category": "service",
+      "tags": [
+        "service:mentoring",
+        "service:volunteering"
+      ],
+      "topics": [
+        "service"
+      ],
+      "is_student_org": true,
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27620"
+    }
+  ]
+}

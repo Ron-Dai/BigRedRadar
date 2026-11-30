@@ -4,6 +4,8 @@ export type Org = {
   category: string | null
   is_student_org: boolean
   upcoming: number
+  tags?: string[]
+  topic_ids?: string[]
 }
 
 export type EventItem = {

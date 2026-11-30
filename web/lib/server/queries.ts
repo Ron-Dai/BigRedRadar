@@ -1,4 +1,5 @@
 import { sql } from './db'
+import { applyApprovedClassification, approvedClassification } from '../approved-club-classifications'
 
 export function parseSlugs(raw: string | null): string[] | null {
   if (!raw) return null
@@ -25,7 +26,7 @@ export async function listOrgs() {
     order by upcoming desc, o.name
   `
 
-  return rows
+  return rows.map(row => applyApprovedClassification(row))
 }
 
 export async function listEvents(slugs: string[] | null) {
@@ -46,7 +47,10 @@ export async function listEvents(slugs: string[] | null) {
     limit 4000
   `
 
-  return rows
+  return rows.map(row => {
+    const approved = approvedClassification(row.org_slug, row.org_name, row.org_category)
+    return approved ? { ...row, org_category: approved.category } : row
+  })
 }
 
 export async function listForCalendar(slugs: string[] | null) {
@@ -75,5 +79,5 @@ export async function findOrg(slug: string) {
     where slug = ${slug} and is_active
   `
 
-  return rows[0] ?? null
+  return rows[0] ? applyApprovedClassification(rows[0]) : null
 }
