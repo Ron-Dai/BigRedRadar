@@ -1,0 +1,3556 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-07",
+  "approval": "User-delegated source review; explicit confident decisions only",
+  "organizations": [
+    {
+      "slug": "absolute-zero-break-dance-club",
+      "name": "Absolute Zero Break Dance Club",
+      "expected_category": "religious",
+      "topics": [
+        "arts"
+      ],
+      "tags": [
+        "arts:dance"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26592",
+      "basis": "使命明确为霹雳舞练习和表演社群。"
+    },
+    {
+      "slug": "aguaclara",
+      "name": "AguaClara",
+      "expected_category": "project-team",
+      "topics": [
+        "technology",
+        "science",
+        "service"
+      ],
+      "tags": [
+        "science:environment",
+        "service:sustainability"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26539",
+      "basis": "使命为研发可持续净水技术并服务社区；不猜测具体工程细分。"
+    },
+    {
+      "slug": "air-and-sea-hospitality",
+      "name": "Air and Sea Hospitality",
+      "expected_category": "pre-professional",
+      "topics": [
+        "business"
+      ],
+      "tags": [
+        "business:hospitality"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26580",
+      "basis": "介绍明确探索航空及邮轮服务行业的职业机会。"
+    },
+    {
+      "slug": "akwe-kon",
+      "name": "Akwe:kon",
+      "expected_category": "residential",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:heritage"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26196",
+      "basis": "住宿使命明确围绕原住民文化与传承。"
+    },
+    {
+      "slug": "alexander-hamilton-society",
+      "name": "Alexander Hamilton Society",
+      "expected_category": "political",
+      "topics": [
+        "policy"
+      ],
+      "tags": [
+        "policy:discussion",
+        "policy:international-affairs"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_28079",
+      "basis": "使命明确为外交、国际安全政策讨论。"
+    },
+    {
+      "slug": "alpha-phi-omega-gamma-chapter",
+      "name": "Alpha Phi Omega - Gamma Chapter",
+      "expected_category": "religious",
+      "topics": [
+        "service"
+      ],
+      "tags": [
+        "service:volunteering"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26567",
+      "basis": "使命明确为社区服务兄弟会，开展校园和社区志愿服务。"
+    },
+    {
+      "slug": "american-fisheries-society-student-subunit-at-cornell",
+      "name": "American Fisheries Society Student Subunit at Cornell",
+      "expected_category": "religious",
+      "topics": [
+        "science"
+      ],
+      "tags": [
+        "science:biology"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_51902",
+      "basis": "使命明确为渔业与水生科学知识交流。"
+    },
+    {
+      "slug": "american-hotel-and-lodging-association-student-chapter-at-cornell-university",
+      "name": "American Hotel and Lodging Association Student Chapter at Cornell University",
+      "expected_category": "pre-professional",
+      "topics": [
+        "business"
+      ],
+      "tags": [
+        "business:hospitality"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26541",
+      "basis": "使命明确为酒店及住宿行业教育与职业交流。"
+    },
+    {
+      "slug": "american-indian-and-indigenous-studies-program",
+      "name": "American Indian and Indigenous Studies Program",
+      "expected_category": null,
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:heritage"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_68772",
+      "basis": "官方原住民研究项目介绍明确为原住民社区及文化教育。"
+    },
+    {
+      "slug": "american-indian-science-and-engineering-society",
+      "name": "American Indian Science and Engineering Society",
+      "expected_category": "cultural",
+      "topics": [
+        "technology",
+        "science",
+        "community"
+      ],
+      "tags": [
+        "community:heritage"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26549",
+      "basis": "官方工程及科学组织类型和使命明确原住民科技社群；具体科研分支不详。"
+    },
+    {
+      "slug": "american-institute-of-chemical-engineers-aiche-at-cornell-university",
+      "name": "American Institute of Chemical Engineers (AIChE) at Cornell University",
+      "expected_category": "religious",
+      "topics": [
+        "technology"
+      ],
+      "tags": [],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26544",
+      "basis": "使命明确为化学工程专业交流；不等同纯化学研究或特定工程细分。"
+    },
+    {
+      "slug": "american-meteorological-society-at-cornell-chapter",
+      "name": "American Meteorological Society at Cornell Chapter",
+      "expected_category": "academic",
+      "topics": [
+        "science"
+      ],
+      "tags": [
+        "science:environment"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26697",
+      "basis": "使命明确为气象与大气科学研究及学习。"
+    },
+    {
+      "slug": "american-society-of-landscape-architects-cornell-graduate-chapter",
+      "name": "American Society of Landscape Architects Cornell Graduate Chapter",
+      "expected_category": "graduate",
+      "topics": [
+        "arts",
+        "service"
+      ],
+      "tags": [
+        "arts:visual-design",
+        "service:sustainability"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_29200",
+      "basis": "使命明确为景观设计、环境规划与可持续空间。"
+    },
+    {
+      "slug": "american-society-of-mechanical-engineers-at-cornell-university-chapter",
+      "name": "American Society of Mechanical Engineers at Cornell University Chapter",
+      "expected_category": "pre-professional",
+      "topics": [
+        "technology"
+      ],
+      "tags": [],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26583",
+      "basis": "使命明确为工程知识与职业交流；未明确机械或航空专项。"
+    },
+    {
+      "slug": "animal-advocacy-at-cornell",
+      "name": "Animal Advocacy at Cornell",
+      "expected_category": "service",
+      "topics": [
+        "service"
+      ],
+      "tags": [
+        "service:accessibility"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_72165",
+      "basis": "使命明确为动物权益倡导；不据此推断生物研究。"
+    },
+    {
+      "slug": "arab-student-association",
+      "name": "Arab Student Association",
+      "expected_category": "religious",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:heritage",
+        "community:languages",
+        "community:exchange"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26573",
+      "basis": "使命明确为阿拉伯语言文化与跨文化对话。"
+    },
+    {
+      "slug": "armenian-student-organization",
+      "name": "Armenian Student Organization",
+      "expected_category": "cultural",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:heritage",
+        "community:languages"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26585",
+      "basis": "使命明确为亚美尼亚文化、语言课程和社群交流。"
+    },
+    {
+      "slug": "art-beyond-cornell",
+      "name": "Art Beyond Cornell",
+      "expected_category": null,
+      "topics": [
+        "arts",
+        "service"
+      ],
+      "tags": [
+        "arts:visual-design",
+        "service:mentoring"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_28065",
+      "basis": "通过艺术创作连接当地机构内青少年并促进成长。"
+    },
+    {
+      "slug": "asl-cornell",
+      "name": "ASL @ Cornell",
+      "expected_category": null,
+      "topics": [
+        "community",
+        "service"
+      ],
+      "tags": [
+        "community:languages",
+        "service:accessibility"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26897",
+      "basis": "使命明确为美国手语、聋人文化及无障碍倡导。"
+    },
+    {
+      "slug": "axsigma-alpha-chi-sigma",
+      "name": "AXSigma - Alpha Chi Sigma",
+      "expected_category": "greek",
+      "topics": [
+        "science",
+        "service"
+      ],
+      "tags": [
+        "science:chemistry",
+        "service:mentoring"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26591",
+      "basis": "使命明确为化学交流及面向青少年的化学教育。"
+    },
+    {
+      "slug": "bangladeshi-students-association",
+      "name": "Bangladeshi Students Association",
+      "expected_category": "cultural",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:heritage"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26651",
+      "basis": "使命明确介绍孟加拉文化与传承。"
+    },
+    {
+      "slug": "bee-hive-society-of-biological-and-environmental-engineering",
+      "name": "BEE Hive Society of Biological and Environmental Engineering",
+      "expected_category": "academic",
+      "topics": [
+        "technology"
+      ],
+      "tags": [],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_47368",
+      "basis": "使命明确为生物与环境工程专业探索；不将专业名称自动扩展为医学研究。"
+    },
+    {
+      "slug": "beta-alpha-psi",
+      "name": "Beta Alpha Psi",
+      "expected_category": "greek",
+      "topics": [
+        "business"
+      ],
+      "tags": [
+        "business:finance"
+      ],
+      "source_url": "https://cornell.campusgroups.com/cubap/home/",
+      "basis": "Cornell官方组织主页明确为会计、金融与商业分析荣誉组织。"
+    },
+    {
+      "slug": "bhangra-at-cornell",
+      "name": "Bhangra at Cornell",
+      "expected_category": "performing-arts",
+      "topics": [
+        "arts",
+        "community"
+      ],
+      "tags": [
+        "arts:dance",
+        "community:heritage"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26613",
+      "basis": "使命明确为旁遮普邦文化及Bhangra舞蹈。"
+    },
+    {
+      "slug": "big-red-buddies",
+      "name": "Big Red Buddies",
+      "expected_category": "service",
+      "topics": [
+        "service"
+      ],
+      "tags": [
+        "service:volunteering",
+        "service:mentoring"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_47047",
+      "basis": "使命明确为Head Start儿童提供每周志愿陪伴和教育支持。"
+    },
+    {
+      "slug": "big-red-vision",
+      "name": "Big Red Vision",
+      "expected_category": "media",
+      "topics": [
+        "science"
+      ],
+      "tags": [
+        "science:health"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_72202",
+      "basis": "使命明确为验光及视光医疗职业兴趣。"
+    },
+    {
+      "slug": "big-red-yoga",
+      "name": "Big Red Yoga",
+      "expected_category": "religious",
+      "topics": [
+        "wellbeing"
+      ],
+      "tags": [
+        "wellbeing:fitness",
+        "wellbeing:mindfulness"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_28072",
+      "basis": "介绍明确为瑜伽练习、哲学讨论与冥想。"
+    },
+    {
+      "slug": "biochemistry-molecular-and-cell-biology-graduate-student-association",
+      "name": "Biochemistry Molecular and Cell Biology Graduate Student Association",
+      "expected_category": "graduate",
+      "topics": [
+        "science"
+      ],
+      "tags": [
+        "science:biology"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26622",
+      "basis": "介绍明确开展生物化学、分子与细胞生物研究讨论。"
+    },
+    {
+      "slug": "biomedical-engineering-society",
+      "name": "Biomedical Engineering Society",
+      "expected_category": "academic",
+      "topics": [
+        "technology",
+        "science"
+      ],
+      "tags": [
+        "science:health"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26623",
+      "basis": "使命明确为生物医学工程的研究与知识交流。"
+    },
+    {
+      "slug": "biomedical-engineering-women-s-group",
+      "name": "Biomedical Engineering Women's Group",
+      "expected_category": "academic",
+      "topics": [
+        "technology"
+      ],
+      "tags": [],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26625",
+      "basis": "使命支持生物医学工程领域女性；介绍未明确具体研究活动。"
+    },
+    {
+      "slug": "birding-club-at-cornell",
+      "name": "Birding Club at Cornell",
+      "expected_category": "interest",
+      "topics": [
+        "science"
+      ],
+      "tags": [],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26616",
+      "basis": "使命明确为鸟类兴趣及鸟类学交流；不推断户外徒步或志愿活动。"
+    },
+    {
+      "slug": "black-in-public-policy",
+      "name": "Black in Public Policy",
+      "expected_category": "graduate",
+      "topics": [
+        "community",
+        "service",
+        "policy"
+      ],
+      "tags": [
+        "community:heritage",
+        "service:accessibility"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74404",
+      "basis": "使命明确黑人公共政策社群、包容与倡导。"
+    },
+    {
+      "slug": "black-students-united",
+      "name": "Black Students United",
+      "expected_category": "cultural",
+      "topics": [
+        "community",
+        "service"
+      ],
+      "tags": [
+        "community:heritage",
+        "service:accessibility"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26653",
+      "basis": "使命明确泛非裔社群支持及权益倡导。"
+    },
+    {
+      "slug": "bowling-club-at-cornell",
+      "name": "Bowling Club at Cornell",
+      "expected_category": "sports",
+      "topics": [
+        "wellbeing"
+      ],
+      "tags": [
+        "wellbeing:individual-sports"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26631",
+      "basis": "使命明确为休闲及竞技保龄球。"
+    },
+    {
+      "slug": "campus-sustainability-office",
+      "name": "Campus Sustainability Office",
+      "expected_category": "campus",
+      "topics": [
+        "service"
+      ],
+      "tags": [
+        "service:sustainability"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_46879",
+      "basis": "官方职责明确为校园可持续发展与气候行动协调。"
+    },
+    {
+      "slug": "cems-club-usa",
+      "name": "CEMS Club USA",
+      "expected_category": "academic",
+      "topics": [
+        "business"
+      ],
+      "tags": [],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_65297",
+      "basis": "介绍明确为管理学商学院联盟及商业职业能力交流；无具体分支。"
+    },
+    {
+      "slug": "chemical-engineering-graduate-student-association-chegsa",
+      "name": "Chemical Engineering Graduate Student Association (ChEGSA)",
+      "expected_category": "graduate",
+      "topics": [
+        "technology"
+      ],
+      "tags": [],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26751",
+      "basis": "介绍明确为化学与生物分子工程专业交流，细分兴趣留空。"
+    },
+    {
+      "slug": "chemistry-peer-advisors-at-cornell",
+      "name": "Chemistry Peer Advisors at Cornell",
+      "expected_category": "academic",
+      "topics": [
+        "science",
+        "service"
+      ],
+      "tags": [
+        "science:chemistry",
+        "service:mentoring"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26753",
+      "basis": "使命明确为化学专业同伴辅导与学习建议。"
+    },
+    {
+      "slug": "chess-club-at-cornell-university",
+      "name": "Chess Club at Cornell University",
+      "expected_category": null,
+      "topics": [
+        "games"
+      ],
+      "tags": [
+        "games:tabletop"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26890",
+      "basis": "使命明确为国际象棋练习及比赛。"
+    },
+    {
+      "slug": "chinese-students-and-scholars-association-at-cornell",
+      "name": "Chinese Students and Scholars Association at Cornell",
+      "expected_category": "cultural",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:international"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26869",
+      "basis": "使命明确为中国学生学者提供社群支持。"
+    },
+    {
+      "slug": "chinese-students-association",
+      "name": "Chinese Students Association",
+      "expected_category": "cultural",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:heritage"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26757",
+      "basis": "使命明确为华人及华裔文化与社群活动。"
+    },
+    {
+      "slug": "circle-k-at-cornell",
+      "name": "Circle K at Cornell",
+      "expected_category": "service",
+      "topics": [
+        "service"
+      ],
+      "tags": [
+        "service:volunteering"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26892",
+      "basis": "使命明确开展校园及社区小型志愿服务。"
+    },
+    {
+      "slug": "coalition-for-de-polarization-at-cornell",
+      "name": "Coalition for De-Polarization at Cornell",
+      "expected_category": "political",
+      "topics": [
+        "policy"
+      ],
+      "tags": [
+        "policy:discussion"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74367",
+      "basis": "使命明确为政治分歧讨论、跨立场对话与去极化。"
+    },
+    {
+      "slug": "college-republicans-at-cornell",
+      "name": "College Republicans at Cornell",
+      "expected_category": "political",
+      "topics": [
+        "policy"
+      ],
+      "tags": [
+        "policy:discussion",
+        "policy:civic"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26856",
+      "basis": "使命明确为政治辩论、公共议题及公民参与。"
+    },
+    {
+      "slug": "collis-institute-for-catholic-thought-and-culture",
+      "name": "COLLIS Institute for Catholic Thought and Culture",
+      "expected_category": "religious",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:faith"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_71516",
+      "basis": "使命明确为天主教思想与信仰社群。"
+    },
+    {
+      "slug": "colombian-graduate-student-association",
+      "name": "Colombian Graduate Student Association",
+      "expected_category": null,
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:international"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74231",
+      "basis": "使命明确为哥伦比亚社群交流与互助。"
+    },
+    {
+      "slug": "combat-robotics-at-cornell",
+      "name": "Combat Robotics at Cornell",
+      "expected_category": "project-team",
+      "topics": [
+        "technology"
+      ],
+      "tags": [
+        "technology:robotics"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_28227",
+      "basis": "使命明确为战斗机器人设计、制造和竞赛。"
+    },
+    {
+      "slug": "computer-reuse-association-at-cornell",
+      "name": "Computer Reuse Association at Cornell",
+      "expected_category": "service",
+      "topics": [
+        "service"
+      ],
+      "tags": [
+        "service:volunteering"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26710",
+      "basis": "使命明确为翻新并捐赠电脑；未说明软件开发或机器人。"
+    },
+    {
+      "slug": "contigo-peru",
+      "name": "Contigo Peru",
+      "expected_category": "cultural",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:heritage"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_49948",
+      "basis": "使命明确推广秘鲁文化及社群交流。"
+    },
+    {
+      "slug": "cornell-advancing-science-and-policy-club",
+      "name": "Cornell Advancing Science and Policy Club",
+      "expected_category": "academic",
+      "topics": [
+        "science",
+        "policy"
+      ],
+      "tags": [
+        "policy:discussion"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26574",
+      "basis": "使命明确为科学政策学习及公共教育。"
+    },
+    {
+      "slug": "cornell-amateur-radio-club",
+      "name": "Cornell Amateur Radio Club",
+      "expected_category": "interest",
+      "topics": [
+        "technology",
+        "games"
+      ],
+      "tags": [],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26680",
+      "basis": "使命明确为业余无线电技术爱好；无机器人或广播节目制作依据。"
+    },
+    {
+      "slug": "cornell-anime-club",
+      "name": "Cornell Anime Club",
+      "expected_category": "interest",
+      "topics": [
+        "games"
+      ],
+      "tags": [
+        "games:fandom"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26777",
+      "basis": "使命明确为日本动漫爱好交流。"
+    },
+    {
+      "slug": "cornell-appdev",
+      "name": "Cornell AppDev",
+      "expected_category": "project-team",
+      "topics": [
+        "technology"
+      ],
+      "tags": [
+        "technology:software"
+      ],
+      "source_url": "https://www.cornellappdev.com/",
+      "basis": "官网明确为移动和网页应用开发团队。"
+    },
+    {
+      "slug": "cornell-assistive-technologies-project-team",
+      "name": "Cornell Assistive Technologies Project Team",
+      "expected_category": "project-team",
+      "topics": [
+        "technology",
+        "service"
+      ],
+      "tags": [
+        "service:accessibility"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_65055",
+      "basis": "使命明确研发辅助技术并支持残障人士；具体技术分支不详。"
+    },
+    {
+      "slug": "cornell-astronomical-society",
+      "name": "Cornell Astronomical Society",
+      "expected_category": "academic",
+      "topics": [
+        "science"
+      ],
+      "tags": [
+        "science:physics"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26882",
+      "basis": "使命明确为天文观测、望远镜与公众天文教育。"
+    },
+    {
+      "slug": "cornell-autoboat",
+      "name": "Cornell AutoBoat",
+      "expected_category": "project-team",
+      "topics": [
+        "technology"
+      ],
+      "tags": [
+        "technology:robotics",
+        "technology:mechanical"
+      ],
+      "source_url": "https://www.cornellautoboat.com/",
+      "basis": "官网明确为自主船舶、海洋机器人及船体工程。"
+    },
+    {
+      "slug": "cornell-baja-racing",
+      "name": "Cornell Baja Racing",
+      "expected_category": "project-team",
+      "topics": [
+        "technology"
+      ],
+      "tags": [
+        "technology:mechanical"
+      ],
+      "source_url": "https://baja.mae.cornell.edu/",
+      "basis": "官网明确为越野车辆设计、制造与竞赛。"
+    },
+    {
+      "slug": "cornell-biomedical-device",
+      "name": "Cornell Biomedical Device",
+      "expected_category": "project-team",
+      "topics": [
+        "technology",
+        "science"
+      ],
+      "tags": [
+        "science:health"
+      ],
+      "source_url": "https://www.cubmd.org/",
+      "basis": "官网明确为生物医学设备设计与研发；具体工程分支留空。"
+    },
+    {
+      "slug": "cornell-brawl-stars-club",
+      "name": "Cornell Brawl Stars Club",
+      "expected_category": "gaming",
+      "topics": [
+        "games"
+      ],
+      "tags": [
+        "games:video-games"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74254",
+      "basis": "使命明确为Brawl Stars电子游戏交流。"
+    },
+    {
+      "slug": "cornell-catholic-graduate-and-professional-student-group",
+      "name": "Cornell Catholic Graduate and Professional Student Group",
+      "expected_category": "religious",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:faith"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_64699",
+      "basis": "使命明确为天主教研究生信仰讨论与社群。"
+    },
+    {
+      "slug": "cornell-cheme-car",
+      "name": "Cornell ChemE Car",
+      "expected_category": "project-team",
+      "topics": [
+        "technology",
+        "science"
+      ],
+      "tags": [
+        "science:chemistry"
+      ],
+      "source_url": "https://chemecar.engineering.cornell.edu/",
+      "basis": "官方介绍明确为利用化学反应驱动车辆的工程项目。"
+    },
+    {
+      "slug": "cornell-cinema",
+      "name": "Cornell Cinema",
+      "expected_category": "campus",
+      "topics": [
+        "media"
+      ],
+      "tags": [
+        "media:film-photo"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_42703",
+      "basis": "官方介绍明确为电影放映与电影艺术讨论。"
+    },
+    {
+      "slug": "cornell-coffee-club",
+      "name": "Cornell Coffee Club",
+      "expected_category": "interest",
+      "topics": [
+        "games"
+      ],
+      "tags": [
+        "games:food"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26814",
+      "basis": "使命明确为咖啡知识、冲泡及品鉴。"
+    },
+    {
+      "slug": "cornell-concrete-canoe",
+      "name": "Cornell Concrete Canoe",
+      "expected_category": "project-team",
+      "topics": [
+        "technology"
+      ],
+      "tags": [],
+      "source_url": "https://cornellconcretecanoe.com/",
+      "basis": "官网明确为混凝土船设计、材料测试与制造；不硬套机械航空细分。"
+    },
+    {
+      "slug": "cornell-contra-dance-club",
+      "name": "Cornell Contra Dance Club",
+      "expected_category": "performing-arts",
+      "topics": [
+        "arts"
+      ],
+      "tags": [
+        "arts:dance"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_73965",
+      "basis": "使命明确为Contra舞蹈活动。"
+    },
+    {
+      "slug": "cornell-custom-silicon-systems",
+      "name": "Cornell Custom Silicon Systems",
+      "expected_category": "project-team",
+      "topics": [
+        "technology"
+      ],
+      "tags": [
+        "technology:robotics"
+      ],
+      "source_url": "https://news.cornell.edu/stories/2024/05/students-revive-classic-microchip-fabrication-open-source-tools",
+      "basis": "Cornell官方报道明确为微芯片设计、测试和制造，匹配电子技术细分。"
+    },
+    {
+      "slug": "cornell-data-science",
+      "name": "Cornell Data Science",
+      "expected_category": "project-team",
+      "topics": [
+        "technology"
+      ],
+      "tags": [
+        "technology:ai-data"
+      ],
+      "source_url": "https://cornelldata.science/",
+      "basis": "官网明确为机器学习、强化学习与数据科学项目。"
+    },
+    {
+      "slug": "cornell-debut",
+      "name": "Cornell DEBUT",
+      "expected_category": "project-team",
+      "topics": [
+        "technology",
+        "science"
+      ],
+      "tags": [
+        "science:health"
+      ],
+      "source_url": "https://cornelldebut.org/",
+      "basis": "团队官方介绍明确为生物医学设备设计、原型开发及竞赛。"
+    },
+    {
+      "slug": "cornell-department-of-music",
+      "name": "Cornell Department of Music",
+      "expected_category": "campus",
+      "topics": [
+        "arts"
+      ],
+      "tags": [
+        "arts:music"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_62171",
+      "basis": "官方院系使命明确为音乐学习、作曲和演出。"
+    },
+    {
+      "slug": "cornell-design-build-fly",
+      "name": "Cornell Design Build Fly",
+      "expected_category": "project-team",
+      "topics": [
+        "technology"
+      ],
+      "tags": [
+        "technology:mechanical"
+      ],
+      "source_url": "https://cornell.campusgroups.com/DBF/club_signup",
+      "basis": "官方目录明确为无线电遥控飞机设计、测试及航空竞赛。"
+    },
+    {
+      "slug": "cornell-digital-tech-innovation",
+      "name": "Cornell Digital Tech & Innovation",
+      "expected_category": "project-team",
+      "topics": [
+        "technology"
+      ],
+      "tags": [
+        "technology:software"
+      ],
+      "source_url": "https://new.cornelldti.org/",
+      "basis": "官网明确开发校园软件产品并开设网页开发课程。"
+    },
+    {
+      "slug": "cornell-electric-vehicles",
+      "name": "Cornell Electric Vehicles",
+      "expected_category": "project-team",
+      "topics": [
+        "technology"
+      ],
+      "tags": [
+        "technology:mechanical",
+        "technology:robotics"
+      ],
+      "source_url": "https://www.cornellelectricvehicles.org/",
+      "basis": "官网明确研发自主高效率电动车及相关电子系统。"
+    },
+    {
+      "slug": "cornell-equine-park",
+      "name": "Cornell Equine Park",
+      "expected_category": "campus",
+      "topics": [
+        "science"
+      ],
+      "tags": [
+        "science:health"
+      ],
+      "source_url": "https://www.vet.cornell.edu/hospitals/cornell-equine-park/about-us",
+      "basis": "Cornell兽医学院官网明确提供马匹照护及兽医教学实践。"
+    },
+    {
+      "slug": "cornell-fanworks-club",
+      "name": "Cornell Fanworks Club",
+      "expected_category": "interest",
+      "topics": [
+        "arts",
+        "media",
+        "games"
+      ],
+      "tags": [
+        "games:fandom",
+        "media:writing",
+        "arts:visual-design"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_67076",
+      "basis": "使命明确为同人小说、同人绘画及相关创作社群。"
+    },
+    {
+      "slug": "cornell-fsae-racing",
+      "name": "Cornell FSAE Racing",
+      "expected_category": "project-team",
+      "topics": [
+        "technology"
+      ],
+      "tags": [
+        "technology:mechanical"
+      ],
+      "source_url": "https://cornellracing.org/",
+      "basis": "官网明确为电动方程式赛车设计与制造。"
+    },
+    {
+      "slug": "cornell-health",
+      "name": "Cornell Health",
+      "expected_category": "campus",
+      "topics": [
+        "science",
+        "wellbeing"
+      ],
+      "tags": [
+        "science:health",
+        "wellbeing:mindfulness"
+      ],
+      "source_url": "https://health.cornell.edu/services",
+      "basis": "Cornell Health官方服务页明确提供医疗及心理健康服务。"
+    },
+    {
+      "slug": "cornell-hunger-relief-program",
+      "name": "Cornell Hunger Relief Program",
+      "expected_category": "service",
+      "topics": [
+        "service"
+      ],
+      "tags": [
+        "service:volunteering"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26762",
+      "basis": "使命明确为食物捐赠及当地饥饿救济。"
+    },
+    {
+      "slug": "cornell-hyperloop",
+      "name": "Cornell Hyperloop",
+      "expected_category": "project-team",
+      "topics": [
+        "technology"
+      ],
+      "tags": [
+        "technology:mechanical"
+      ],
+      "source_url": "https://www.cornellhyperloop.com/",
+      "basis": "官网明确为高速运输舱及推进结构的设计和测试。"
+    },
+    {
+      "slug": "cornell-igem",
+      "name": "Cornell iGEM",
+      "expected_category": "project-team",
+      "topics": [
+        "science"
+      ],
+      "tags": [
+        "science:biology",
+        "science:health"
+      ],
+      "source_url": "https://igem.engineering.cornell.edu/",
+      "basis": "官网明确为合成生物学、组织修复及生物材料项目。"
+    },
+    {
+      "slug": "cornell-lab-of-ornithology",
+      "name": "Cornell Lab of Ornithology",
+      "expected_category": "campus",
+      "topics": [
+        "science"
+      ],
+      "tags": [
+        "science:biology",
+        "science:environment"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74047",
+      "basis": "使命明确为鸟类研究和生物多样性保护。"
+    },
+    {
+      "slug": "cornell-mars-rover",
+      "name": "Cornell Mars Rover",
+      "expected_category": "project-team",
+      "topics": [
+        "technology"
+      ],
+      "tags": [
+        "technology:robotics"
+      ],
+      "source_url": "https://marsrover.engineering.cornell.edu/",
+      "basis": "官网明确设计和制造火星探测机器人。"
+    },
+    {
+      "slug": "cornell-nexus",
+      "name": "Cornell Nexus",
+      "expected_category": "project-team",
+      "topics": [
+        "technology",
+        "science",
+        "service"
+      ],
+      "tags": [
+        "technology:robotics",
+        "service:sustainability",
+        "science:environment"
+      ],
+      "source_url": "https://www.cornellnexus.com/",
+      "basis": "官网明确研发清理海滩微塑料的自主机器人。"
+    },
+    {
+      "slug": "cornell-outdoor-education",
+      "name": "Cornell Outdoor Education",
+      "expected_category": "campus",
+      "topics": [
+        "wellbeing"
+      ],
+      "tags": [
+        "wellbeing:outdoors",
+        "wellbeing:fitness"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_35872",
+      "basis": "使命明确为户外体验、技能训练与健身。"
+    },
+    {
+      "slug": "cornell-physical-education-and-recreation",
+      "name": "Cornell Physical Education and Recreation",
+      "expected_category": "campus",
+      "topics": [
+        "wellbeing"
+      ],
+      "tags": [
+        "wellbeing:fitness"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_33400",
+      "basis": "官方职责涵盖体育、健身和休闲活动；不指定某一运动项目。"
+    },
+    {
+      "slug": "cornell-pok-mon-ace-trainers-club",
+      "name": "Cornell Pokémon ACE Trainers Club",
+      "expected_category": "religious",
+      "topics": [
+        "games"
+      ],
+      "tags": [
+        "games:video-games",
+        "games:tabletop",
+        "games:fandom"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74357",
+      "basis": "使命明确为宝可梦电子游戏、卡牌及相关爱好活动。"
+    },
+    {
+      "slug": "cornell-rocketry",
+      "name": "Cornell Rocketry",
+      "expected_category": "project-team",
+      "topics": [
+        "technology"
+      ],
+      "tags": [
+        "technology:mechanical"
+      ],
+      "source_url": "https://cornellrocketryteam.com/",
+      "basis": "官网明确设计、制造并发射高功率火箭。"
+    },
+    {
+      "slug": "cornell-salt",
+      "name": "Cornell SALT",
+      "expected_category": "project-team",
+      "topics": [
+        "technology",
+        "science",
+        "service"
+      ],
+      "tags": [
+        "technology:mechanical",
+        "science:chemistry",
+        "service:sustainability"
+      ],
+      "source_url": "https://www.csaltcornell.org/",
+      "basis": "官网明确为海洋能源系统、机械组件及材料化学研究。"
+    },
+    {
+      "slug": "cornell-seismic-design",
+      "name": "Cornell Seismic Design",
+      "expected_category": "project-team",
+      "topics": [
+        "technology"
+      ],
+      "tags": [],
+      "source_url": "https://www.cornellseismicdesign.com/",
+      "basis": "官网明确为抗震结构设计、建造和测试；问卷无土木工程细分，不强套机械。"
+    },
+    {
+      "slug": "cornell-steel-bridge",
+      "name": "Cornell Steel Bridge",
+      "expected_category": "project-team",
+      "topics": [
+        "technology"
+      ],
+      "tags": [],
+      "source_url": "https://steelbridge.engineering.cornell.edu/",
+      "basis": "官网明确为钢桥设计、焊接及建造；问卷无土木工程细分。"
+    },
+    {
+      "slug": "cornell-turkish-graduate-student-association",
+      "name": "Cornell Turkish Graduate Student Association",
+      "expected_category": "graduate",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:heritage",
+        "community:exchange"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27561",
+      "basis": "使命明确为土耳其文化及跨文化交流。"
+    },
+    {
+      "slug": "cornell-undergraduate-research-board",
+      "name": "Cornell Undergraduate Research Board",
+      "expected_category": "academic",
+      "topics": [
+        "science"
+      ],
+      "tags": [],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26914",
+      "basis": "使命明确支持本科研究探索，不强行归入特定科研学科。"
+    },
+    {
+      "slug": "cornell-unicef-chapter",
+      "name": "Cornell Unicef Chapter",
+      "expected_category": null,
+      "topics": [
+        "service"
+      ],
+      "tags": [
+        "service:accessibility"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_32754",
+      "basis": "使命明确为儿童权益及公平倡导。"
+    },
+    {
+      "slug": "cuauv",
+      "name": "Cornell University Autonomous Underwater Vehicle",
+      "expected_category": "project-team",
+      "topics": [
+        "technology"
+      ],
+      "tags": [
+        "technology:robotics"
+      ],
+      "source_url": "https://cuauv.org/",
+      "basis": "官网明确为自主水下机器人设计、制造和编程。"
+    },
+    {
+      "slug": "cornell-university-extended-reality",
+      "name": "Cornell University Extended Reality",
+      "expected_category": "project-team",
+      "topics": [
+        "technology",
+        "games"
+      ],
+      "tags": [
+        "technology:software",
+        "technology:ai-data",
+        "games:video-games"
+      ],
+      "source_url": "https://cornellxr.com/",
+      "basis": "官网明确为扩展现实软件、机器学习、触觉设备及VR游戏。"
+    },
+    {
+      "slug": "cuair",
+      "name": "Cornell University Unmanned Air Systems",
+      "expected_category": "project-team",
+      "topics": [
+        "technology"
+      ],
+      "tags": [
+        "technology:mechanical",
+        "technology:robotics"
+      ],
+      "source_url": "https://cuair.org/",
+      "basis": "官网明确为自主搜索救援无人飞行系统。"
+    },
+    {
+      "slug": "cornell-votes",
+      "name": "Cornell Votes",
+      "expected_category": "political",
+      "topics": [
+        "policy"
+      ],
+      "tags": [
+        "policy:civic",
+        "policy:discussion"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26839",
+      "basis": "使命明确为投票、民主参与及公民讨论。"
+    },
+    {
+      "slug": "cru",
+      "name": "Cru",
+      "expected_category": "religious",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:faith"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26858",
+      "basis": "使命明确为基督教敬拜、查经及祈祷。"
+    },
+    {
+      "slug": "cryosphere-community-at-cornell",
+      "name": "Cryosphere Community at Cornell",
+      "expected_category": "academic",
+      "topics": [
+        "science"
+      ],
+      "tags": [
+        "science:environment"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74141",
+      "basis": "使命明确为冰冻圈研究及学术交流。"
+    },
+    {
+      "slug": "cu-autonomous-drone",
+      "name": "CU Autonomous Drone",
+      "expected_category": "project-team",
+      "topics": [
+        "technology"
+      ],
+      "tags": [
+        "technology:robotics",
+        "technology:mechanical"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27292",
+      "basis": "使命明确为无人飞行器的研发与实践。"
+    },
+    {
+      "slug": "cu-geodata",
+      "name": "CU GeoData",
+      "expected_category": "project-team",
+      "topics": [
+        "technology",
+        "science"
+      ],
+      "tags": [
+        "science:environment"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_73982",
+      "basis": "使命明确为大气、地质和水文数据仪器研发；仪器并不自动等同机器人。"
+    },
+    {
+      "slug": "cu-sail",
+      "name": "CU Sail",
+      "expected_category": "project-team",
+      "topics": [
+        "technology"
+      ],
+      "tags": [
+        "technology:robotics",
+        "technology:mechanical"
+      ],
+      "source_url": "https://cusail.com/",
+      "basis": "官网明确为自主帆船、机器人航行与机械设计。"
+    },
+    {
+      "slug": "cupb-cornell-university-program-board",
+      "name": "CUPB Cornell University Program Board",
+      "expected_category": "campus",
+      "topics": [
+        "arts"
+      ],
+      "tags": [],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26913",
+      "basis": "使命明确邀请艺术家并组织文艺演出；具体艺术分支不详。"
+    },
+    {
+      "slug": "cyber-security-club-at-cornell",
+      "name": "Cyber Security Club at Cornell",
+      "expected_category": "academic",
+      "topics": [
+        "technology"
+      ],
+      "tags": [],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26712",
+      "basis": "使命明确为网络安全技术实践；不把网络安全直接等同软件开发或AI。"
+    },
+    {
+      "slug": "dancer-s-alliance-at-cornell",
+      "name": "Dancer's Alliance at Cornell",
+      "expected_category": "performing-arts",
+      "topics": [
+        "arts"
+      ],
+      "tags": [
+        "arts:dance"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26951",
+      "basis": "使命明确为舞蹈工作坊、编舞及舞者交流。"
+    },
+    {
+      "slug": "dancesport-at-cornell",
+      "name": "DanceSport at Cornell",
+      "expected_category": "performing-arts",
+      "topics": [
+        "arts"
+      ],
+      "tags": [
+        "arts:dance"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26952",
+      "basis": "使命明确为竞技交谊舞教学和比赛。"
+    },
+    {
+      "slug": "delta-kappa-alpha-professional-cinematic-society",
+      "name": "Delta Kappa Alpha Professional Cinematic Society",
+      "expected_category": "greek",
+      "topics": [
+        "media"
+      ],
+      "tags": [
+        "media:film-photo"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26960",
+      "basis": "使命明确为电影、电视、拍摄、剪辑及制作。"
+    },
+    {
+      "slug": "department-of-performing-and-media-arts",
+      "name": "Department of Performing and Media Arts",
+      "expected_category": "campus",
+      "topics": [
+        "arts",
+        "media"
+      ],
+      "tags": [
+        "arts:theater",
+        "arts:dance",
+        "media:film-photo"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_55193",
+      "basis": "官方院系使命明确包含戏剧、舞蹈、电影和电视。"
+    },
+    {
+      "slug": "dietetics-association-at-cornell-university",
+      "name": "Dietetics Association at Cornell University",
+      "expected_category": "pre-professional",
+      "topics": [
+        "science"
+      ],
+      "tags": [
+        "science:health"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26896",
+      "basis": "使命明确为营养学及相关教育与职业实践。"
+    },
+    {
+      "slug": "dilmun-hill-student-farm",
+      "name": "Dilmun Hill Student Farm",
+      "expected_category": "service",
+      "topics": [
+        "science",
+        "service"
+      ],
+      "tags": [
+        "service:sustainability",
+        "science:environment"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26959",
+      "basis": "官方介绍明确为生态农业、农场实践与研究。"
+    },
+    {
+      "slug": "disability-advocates-union",
+      "name": "Disability Advocates Union",
+      "expected_category": null,
+      "topics": [
+        "service"
+      ],
+      "tags": [
+        "service:accessibility"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_65061",
+      "basis": "使命明确为残障权益及校园无障碍倡导。"
+    },
+    {
+      "slug": "dragon-boat-club-at-cornell",
+      "name": "Dragon Boat Club at Cornell",
+      "expected_category": "sports",
+      "topics": [
+        "wellbeing"
+      ],
+      "tags": [
+        "wellbeing:team-sports"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26713",
+      "basis": "使命明确为龙舟练习及团队运动。"
+    },
+    {
+      "slug": "east-african-students-together",
+      "name": "East African Students Together",
+      "expected_category": "cultural",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:heritage"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_28179",
+      "basis": "使命明确为东非文化及社群活动。"
+    },
+    {
+      "slug": "encouraging-young-engineers-and-scientists",
+      "name": "Encouraging Young Engineers and Scientists",
+      "expected_category": "service",
+      "topics": [
+        "technology",
+        "science",
+        "service"
+      ],
+      "tags": [
+        "service:mentoring"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27002",
+      "basis": "使命明确为当地小学生提供科学与工程教育活动。"
+    },
+    {
+      "slug": "eng-society-of-asian-scientists-and-engineers-at-cornell",
+      "name": "ENG - Society of Asian Scientists and Engineers at Cornell",
+      "expected_category": "pre-professional",
+      "topics": [
+        "technology",
+        "science",
+        "community"
+      ],
+      "tags": [
+        "community:heritage"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27433",
+      "basis": "使命明确支持亚裔科学工程社群，具体科研分支不详。"
+    },
+    {
+      "slug": "engineering-world-health",
+      "name": "Engineering World Health",
+      "expected_category": "project-team",
+      "topics": [
+        "technology",
+        "science"
+      ],
+      "tags": [
+        "science:health"
+      ],
+      "source_url": "https://www.cornellewh.org/",
+      "basis": "官网明确为面向弱势社区研发和实施医疗技术解决方案。"
+    },
+    {
+      "slug": "engineers-for-a-sustainable-world",
+      "name": "Engineers for a Sustainable World",
+      "expected_category": "project-team",
+      "topics": [
+        "technology",
+        "service"
+      ],
+      "tags": [
+        "service:sustainability"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26997",
+      "basis": "使命明确为可持续技术研发与教育。"
+    },
+    {
+      "slug": "engineers-in-action",
+      "name": "Engineers in Action",
+      "expected_category": "project-team",
+      "topics": [
+        "technology",
+        "service"
+      ],
+      "tags": [
+        "service:volunteering"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_73983",
+      "basis": "使命明确与社区合作建设桥梁及水卫生系统。"
+    },
+    {
+      "slug": "engineers-without-borders",
+      "name": "Engineers Without Borders",
+      "expected_category": "project-team",
+      "topics": [
+        "technology",
+        "service"
+      ],
+      "tags": [
+        "service:volunteering",
+        "service:sustainability"
+      ],
+      "source_url": "https://ewbcornell.org/",
+      "basis": "官网明确与社区合作建设水、卫生及住房基础设施。"
+    },
+    {
+      "slug": "entrepreneurship-at-cornell",
+      "name": "Entrepreneurship at Cornell",
+      "expected_category": "religious",
+      "topics": [
+        "business"
+      ],
+      "tags": [
+        "business:startups"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_66339",
+      "basis": "官方项目介绍明确为创业支持、孵化与导师资源。"
+    },
+    {
+      "slug": "epsilon-nu-tau",
+      "name": "Epsilon Nu Tau",
+      "expected_category": "greek",
+      "topics": [
+        "business"
+      ],
+      "tags": [
+        "business:startups"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_29261",
+      "basis": "使命明确为学生创业者发展企业提供支持。"
+    },
+    {
+      "slug": "fantastic-fungi-fanatics",
+      "name": "Fantastic Fungi Fanatics",
+      "expected_category": "religious",
+      "topics": [
+        "science",
+        "games"
+      ],
+      "tags": [
+        "science:biology",
+        "games:food"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27016",
+      "basis": "使命明确包含真菌学、蘑菇辨识及烹饪。"
+    },
+    {
+      "slug": "fighting-game-club-at-cornell",
+      "name": "Fighting Game Club at Cornell",
+      "expected_category": "gaming",
+      "topics": [
+        "games"
+      ],
+      "tags": [
+        "games:video-games"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74195",
+      "basis": "使命明确为格斗电子游戏练习及竞赛。"
+    },
+    {
+      "slug": "food-science-club",
+      "name": "Food Science Club",
+      "expected_category": "academic",
+      "topics": [
+        "science"
+      ],
+      "tags": [],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27033",
+      "basis": "使命明确为食品科学学习与行业交流；不是烹饪社团，细分留空。"
+    },
+    {
+      "slug": "footvolley-at-cornell",
+      "name": "Footvolley at Cornell",
+      "expected_category": "sports",
+      "topics": [
+        "wellbeing"
+      ],
+      "tags": [
+        "wellbeing:team-sports"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_64268",
+      "basis": "使命明确为足排球练习及比赛。"
+    },
+    {
+      "slug": "gaming-at-cornell",
+      "name": "Gaming at Cornell",
+      "expected_category": "gaming",
+      "topics": [
+        "games"
+      ],
+      "tags": [
+        "games:video-games",
+        "games:tabletop"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_56059",
+      "basis": "使命明确覆盖电子游戏、电竞与桌游。"
+    },
+    {
+      "slug": "gender-equity-resource-center",
+      "name": "Gender Equity Resource Center",
+      "expected_category": "campus",
+      "topics": [
+        "service"
+      ],
+      "tags": [
+        "service:accessibility"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_35950",
+      "basis": "官方使命明确为性别平等、包容及校园支持。"
+    },
+    {
+      "slug": "genetics-genomics-development-graduate-student-association",
+      "name": "Genetics, Genomics, & Development Graduate Student Association",
+      "expected_category": "graduate",
+      "topics": [
+        "science"
+      ],
+      "tags": [
+        "science:biology"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27049",
+      "basis": "官方专业领域明确为遗传学、基因组及发育生物学的学术环境。"
+    },
+    {
+      "slug": "ghanaians-at-cornell",
+      "name": "Ghanaians at Cornell",
+      "expected_category": "cultural",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:heritage"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27042",
+      "basis": "使命明确为加纳文化及社群交流。"
+    },
+    {
+      "slug": "global-cornell",
+      "name": "Global Cornell",
+      "expected_category": "campus",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:exchange",
+        "community:international"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_72038",
+      "basis": "官方职责明确为国际交流及国际社群支持。"
+    },
+    {
+      "slug": "global-health-student-advisory-board",
+      "name": "Global Health Student Advisory Board",
+      "expected_category": "academic",
+      "topics": [
+        "science",
+        "service"
+      ],
+      "tags": [
+        "science:health",
+        "service:health-outreach"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27051",
+      "basis": "使命明确为全球公共卫生教育及健康公平。"
+    },
+    {
+      "slug": "grad-student-improv-club",
+      "name": "Grad Student Improv Club",
+      "expected_category": "performing-arts",
+      "topics": [
+        "arts"
+      ],
+      "tags": [
+        "arts:theater"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_32514",
+      "basis": "使命明确为即兴戏剧表演。"
+    },
+    {
+      "slug": "graduate-christian-fellowship-at-cornell",
+      "name": "Graduate Christian Fellowship at Cornell",
+      "expected_category": "religious",
+      "topics": [
+        "community",
+        "service"
+      ],
+      "tags": [
+        "community:faith",
+        "service:volunteering"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27045",
+      "basis": "使命明确为基督教查经、敬拜及社区服务。"
+    },
+    {
+      "slug": "graduate-student-school-outreach-program",
+      "name": "Graduate Student School Outreach Program",
+      "expected_category": "graduate",
+      "topics": [
+        "service"
+      ],
+      "tags": [
+        "service:mentoring"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_44409",
+      "basis": "使命明确为当地K-12学校提供课程拓展及教育支持。"
+    },
+    {
+      "slug": "graduate-students-in-public-policy",
+      "name": "Graduate Students in Public Policy",
+      "expected_category": "graduate",
+      "topics": [
+        "policy"
+      ],
+      "tags": [
+        "policy:discussion"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27065",
+      "basis": "使命明确为公共政策研究研讨及交流。"
+    },
+    {
+      "slug": "graduate-women-in-science",
+      "name": "Graduate Women in Science",
+      "expected_category": "graduate",
+      "topics": [
+        "science",
+        "service"
+      ],
+      "tags": [
+        "service:accessibility",
+        "service:mentoring"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27068",
+      "basis": "使命明确为科学教育、女性与性别少数群体支持及倡导。"
+    },
+    {
+      "slug": "guild-of-visual-arts",
+      "name": "Guild of Visual Arts",
+      "expected_category": "performing-arts",
+      "topics": [
+        "arts"
+      ],
+      "tags": [
+        "arts:visual-design"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27067",
+      "basis": "使命明确为视觉艺术学习及创作交流。"
+    },
+    {
+      "slug": "hack4impact-cornell",
+      "name": "Hack4Impact Cornell",
+      "expected_category": "project-team",
+      "topics": [
+        "technology",
+        "service"
+      ],
+      "tags": [
+        "technology:software",
+        "service:volunteering"
+      ],
+      "source_url": "https://cornell.campusgroups.com/h4i/home/",
+      "basis": "Cornell官方组织主页明确为公益组织开发软件。"
+    },
+    {
+      "slug": "haitian-students-association",
+      "name": "Haitian Students Association",
+      "expected_category": "cultural",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:heritage"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27073",
+      "basis": "使命明确推广海地历史与文化。"
+    },
+    {
+      "slug": "herpetological-society-at-cornell",
+      "name": "Herpetological Society at Cornell",
+      "expected_category": "academic",
+      "topics": [
+        "science"
+      ],
+      "tags": [
+        "science:biology",
+        "science:environment"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26754",
+      "basis": "使命明确为爬行动物和两栖动物研究及保护教育。"
+    },
+    {
+      "slug": "hindu-yuva-at-cornell",
+      "name": "Hindu YUVA at Cornell",
+      "expected_category": "religious",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:faith",
+        "community:heritage"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_72594",
+      "basis": "使命明确为印度教文化与信仰实践。"
+    },
+    {
+      "slug": "homelessness-action-project-at-cornell",
+      "name": "Homelessness Action Project at Cornell",
+      "expected_category": "service",
+      "topics": [
+        "service"
+      ],
+      "tags": [
+        "service:volunteering",
+        "service:accessibility"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74032",
+      "basis": "使命明确支持无家可归者服务和权益。"
+    },
+    {
+      "slug": "hong-kong-student-association",
+      "name": "Hong Kong Student Association",
+      "expected_category": "cultural",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:heritage"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27095",
+      "basis": "使命明确为香港文化活动。"
+    },
+    {
+      "slug": "hortus-forum-undergraduate-horticulture-club",
+      "name": "Hortus Forum - Undergraduate Horticulture Club",
+      "expected_category": "academic",
+      "topics": [
+        "science"
+      ],
+      "tags": [
+        "science:biology"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27098",
+      "basis": "使命明确为园艺、植物教育和实践。"
+    },
+    {
+      "slug": "hosa-future-health-professionals-cornell-chapter",
+      "name": "HOSA - Future Health Professionals - Cornell Chapter",
+      "expected_category": null,
+      "topics": [
+        "science"
+      ],
+      "tags": [
+        "science:health"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74256",
+      "basis": "使命明确为健康专业教育与实践。"
+    },
+    {
+      "slug": "hydroponics-at-cornell",
+      "name": "Hydroponics at Cornell",
+      "expected_category": "academic",
+      "topics": [
+        "technology",
+        "science"
+      ],
+      "tags": [
+        "science:biology"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27105",
+      "basis": "使命明确为水培作物及农业技术实践。"
+    },
+    {
+      "slug": "impact-dance-troupe",
+      "name": "Impact Dance Troupe",
+      "expected_category": "performing-arts",
+      "topics": [
+        "arts"
+      ],
+      "tags": [
+        "arts:dance"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27123",
+      "basis": "使命明确为舞蹈编排和表演。"
+    },
+    {
+      "slug": "india-association-at-cornell-university",
+      "name": "India Association at Cornell University",
+      "expected_category": "cultural",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:international",
+        "community:heritage"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27125",
+      "basis": "使命明确为印度学生社群及文化庆祝。"
+    },
+    {
+      "slug": "indigenous-graduate-student-association",
+      "name": "Indigenous Graduate Student Association",
+      "expected_category": "graduate",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:heritage"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27115",
+      "basis": "使命明确为原住民研究生社群支持。"
+    },
+    {
+      "slug": "indonesian-association-at-cornell",
+      "name": "Indonesian Association at Cornell",
+      "expected_category": "religious",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:international"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27126",
+      "basis": "使命明确为印度尼西亚社群支持。"
+    },
+    {
+      "slug": "institute-of-electrical-and-electronics-engineers-ieee",
+      "name": "Institute of Electrical and Electronics Engineers (IEEE)",
+      "expected_category": "pre-professional",
+      "topics": [
+        "technology"
+      ],
+      "tags": [
+        "technology:robotics"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27111",
+      "basis": "官方介绍明确为电气及计算机工程专业社群；问卷细分包含电子技术。"
+    },
+    {
+      "slug": "intellectual-property-and-ethics-club-at-cornell",
+      "name": "Intellectual Property and Ethics Club at Cornell",
+      "expected_category": null,
+      "topics": [
+        "policy"
+      ],
+      "tags": [
+        "policy:law",
+        "policy:discussion"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_43913",
+      "basis": "使命明确为知识产权及伦理的研究与辩论。"
+    },
+    {
+      "slug": "international-affairs-society-at-cornell",
+      "name": "International Affairs Society at Cornell",
+      "expected_category": "academic",
+      "topics": [
+        "policy"
+      ],
+      "tags": [
+        "policy:international-affairs",
+        "policy:discussion"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26769",
+      "basis": "使命明确为国际关系与模拟联合国。"
+    },
+    {
+      "slug": "international-graduate-and-professional-students-organization",
+      "name": "International Graduate and Professional Students Organization",
+      "expected_category": "graduate",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:international"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74138",
+      "basis": "使命明确支持国际研究生社群。"
+    },
+    {
+      "slug": "jazzplus",
+      "name": "JazzPlus",
+      "expected_category": "performing-arts",
+      "topics": [
+        "arts"
+      ],
+      "tags": [
+        "arts:music"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27142",
+      "basis": "使命明确为爵士乐技巧、作曲、即兴及演出。"
+    },
+    {
+      "slug": "jewish-graduate-student-association",
+      "name": "Jewish Graduate Student Association",
+      "expected_category": "religious",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:heritage"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74109",
+      "basis": "使命明确为犹太社群活动，未写宗教实践，不增加信仰标签。"
+    },
+    {
+      "slug": "jgsm-br-tech-strategy",
+      "name": "JGSM - BR Tech Strategy",
+      "expected_category": null,
+      "topics": [
+        "business"
+      ],
+      "tags": [
+        "business:startups",
+        "business:consulting"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26650",
+      "basis": "使命明确为初创企业技术商业化及咨询项目。"
+    },
+    {
+      "slug": "jgsm-johnson-southeast-asian-club",
+      "name": "JGSM - Johnson Southeast Asian Club",
+      "expected_category": null,
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:heritage"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74147",
+      "basis": "使命明确为东南亚文化活动。"
+    },
+    {
+      "slug": "karate-club-at-cornell",
+      "name": "Karate Club at Cornell",
+      "expected_category": "sports",
+      "topics": [
+        "wellbeing"
+      ],
+      "tags": [
+        "wellbeing:individual-sports"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27189",
+      "basis": "使命明确为个人空手道练习。"
+    },
+    {
+      "slug": "kendo-club-at-cornell-university",
+      "name": "Kendo Club at Cornell University",
+      "expected_category": "sports",
+      "topics": [
+        "wellbeing"
+      ],
+      "tags": [
+        "wellbeing:individual-sports"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26782",
+      "basis": "使命明确为剑道练习及比赛。"
+    },
+    {
+      "slug": "khiladi-at-cornell",
+      "name": "Khiladi at Cornell",
+      "expected_category": "performing-arts",
+      "topics": [
+        "arts",
+        "community"
+      ],
+      "tags": [
+        "arts:dance",
+        "community:heritage"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74441",
+      "basis": "使命明确为南亚融合舞蹈、文化表达与演出。"
+    },
+    {
+      "slug": "kidney-disease-screening-and-awareness-program",
+      "name": "Kidney Disease Screening and Awareness Program",
+      "expected_category": "service",
+      "topics": [
+        "science",
+        "service"
+      ],
+      "tags": [
+        "service:health-outreach",
+        "science:health"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27193",
+      "basis": "使命明确为肾脏筛查及弱势社区健康教育。"
+    },
+    {
+      "slug": "knit-with-care",
+      "name": "Knit With Care",
+      "expected_category": "service",
+      "topics": [
+        "games"
+      ],
+      "tags": [
+        "games:crafts"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27200",
+      "basis": "使命明确教授编织、钩针及纤维手工。"
+    },
+    {
+      "slug": "korean-graduate-student-association",
+      "name": "Korean Graduate Student Association",
+      "expected_category": "graduate",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:international",
+        "community:heritage"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27197",
+      "basis": "使命明确为韩国研究生文化及国际社群交流。"
+    },
+    {
+      "slug": "lambda-theta-phi",
+      "name": "Lambda Theta Phi",
+      "expected_category": "greek",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:heritage"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74270",
+      "basis": "使命明确为拉丁裔社群身份及平等支持；不从兄弟会身份推断宗教。"
+    },
+    {
+      "slug": "language-expansion-program",
+      "name": "Language Expansion Program",
+      "expected_category": "campus",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:languages",
+        "community:exchange"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27219",
+      "basis": "使命明确为同伴语言练习及文化交流。"
+    },
+    {
+      "slug": "latidos-at-cornell",
+      "name": "Latidos at Cornell",
+      "expected_category": null,
+      "topics": [
+        "science",
+        "community",
+        "service"
+      ],
+      "tags": [
+        "science:health",
+        "community:heritage",
+        "service:accessibility"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74334",
+      "basis": "使命明确为拉丁裔医学职业社群及医疗公平倡导。"
+    },
+    {
+      "slug": "latina-o-studies-program-lsp-student-success-office",
+      "name": "Latina/o Studies Program & LSP Student Success Office",
+      "expected_category": "campus",
+      "topics": [
+        "community",
+        "service"
+      ],
+      "tags": [
+        "community:heritage",
+        "service:mentoring"
+      ],
+      "source_url": "https://latino.cornell.edu/about-us",
+      "basis": "官方项目介绍明确为拉丁文化学习及学生导师支持。"
+    },
+    {
+      "slug": "latine-graduate-student-coalition",
+      "name": "Latine Graduate Student Coalition",
+      "expected_category": "graduate",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:heritage"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27223",
+      "basis": "使命明确支持拉丁裔研究生社群。"
+    },
+    {
+      "slug": "latino-living-center",
+      "name": "Latino Living Center",
+      "expected_category": "residential",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:heritage"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_25036",
+      "basis": "住宿使命明确为拉丁裔文化教育及社群发展。"
+    },
+    {
+      "slug": "law-american-constitution-society-the-cornell-law-school-student-chapter",
+      "name": "LAW - American Constitution Society the Cornell Law School Student Chapter",
+      "expected_category": "graduate",
+      "topics": [
+        "policy"
+      ],
+      "tags": [
+        "policy:law",
+        "policy:discussion"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26528",
+      "basis": "使命明确为宪法、法治及法律政策讨论。"
+    },
+    {
+      "slug": "law-black-law-students-association",
+      "name": "LAW - Black Law Students Association",
+      "expected_category": "graduate",
+      "topics": [
+        "community",
+        "policy"
+      ],
+      "tags": [
+        "policy:law",
+        "community:heritage"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26621",
+      "basis": "使命明确支持黑人法律学生专业及文化发展。"
+    },
+    {
+      "slug": "law-briggs-society-of-international-law",
+      "name": "LAW - Briggs Society of International Law",
+      "expected_category": "graduate",
+      "topics": [
+        "policy"
+      ],
+      "tags": [
+        "policy:law",
+        "policy:international-affairs"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26643",
+      "basis": "使命明确为国际法及国际法律议题交流。"
+    },
+    {
+      "slug": "law-business-law-society",
+      "name": "LAW - Business Law Society",
+      "expected_category": "graduate",
+      "topics": [
+        "business",
+        "policy"
+      ],
+      "tags": [
+        "policy:law"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26620",
+      "basis": "使命明确为公司及商事法律跨学科学习；没有具体投资或咨询活动依据。"
+    },
+    {
+      "slug": "law-california-law-students-association",
+      "name": "LAW - California Law Students Association",
+      "expected_category": "graduate",
+      "topics": [
+        "policy"
+      ],
+      "tags": [
+        "policy:law"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26668",
+      "basis": "使命明确为加州法律实习、职业及律师资格资源。"
+    },
+    {
+      "slug": "law-cornell-middle-eastern-and-north-african-law-students-association",
+      "name": "LAW - Cornell Middle Eastern and North African Law Students Association",
+      "expected_category": "graduate",
+      "topics": [
+        "community",
+        "policy"
+      ],
+      "tags": [
+        "community:heritage",
+        "policy:law"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_73962",
+      "basis": "使命明确为中东北非文化社群及相关法律议题。"
+    },
+    {
+      "slug": "law-federalist-society-at-cornell",
+      "name": "LAW - Federalist Society at Cornell",
+      "expected_category": "graduate",
+      "topics": [
+        "policy"
+      ],
+      "tags": [
+        "policy:law",
+        "policy:discussion"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27014",
+      "basis": "使命明确为宪法、司法与法律解释原则。"
+    },
+    {
+      "slug": "law-first-generation-student-association",
+      "name": "LAW - First-Generation Student Association",
+      "expected_category": "graduate",
+      "topics": [
+        "community",
+        "service"
+      ],
+      "tags": [
+        "community:heritage",
+        "service:accessibility"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27713",
+      "basis": "使命明确为第一代及低收入法律学生身份支持与倡导；未把一般支持等同法律研究。"
+    },
+    {
+      "slug": "law-korea-law-and-culture-society",
+      "name": "LAW - Korea Law and Culture Society",
+      "expected_category": "graduate",
+      "topics": [
+        "community",
+        "policy"
+      ],
+      "tags": [
+        "policy:law",
+        "community:heritage"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_67353",
+      "basis": "使命明确为韩国法律职业及文化联系。"
+    },
+    {
+      "slug": "law-veteran-student-association-at-cornell-law",
+      "name": "Law - Veteran Student Association at Cornell Law",
+      "expected_category": "graduate",
+      "topics": [
+        "policy"
+      ],
+      "tags": [
+        "policy:law",
+        "policy:international-affairs"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26799",
+      "basis": "使命明确为军事、退伍军人及国际法领域的法律职业。"
+    },
+    {
+      "slug": "law-women-of-color-collective",
+      "name": "LAW - WOMEN OF COLOR COLLECTIVE",
+      "expected_category": "graduate",
+      "topics": [
+        "community",
+        "service"
+      ],
+      "tags": [
+        "community:heritage",
+        "service:accessibility"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27213",
+      "basis": "使命明确支持有色人种女性法律学生社群与平等机会。"
+    },
+    {
+      "slug": "les-femmes-de-substance",
+      "name": "Les Femmes de Substance",
+      "expected_category": null,
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:heritage"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27221",
+      "basis": "使命明确为黑人女性文化及领导力社群。"
+    },
+    {
+      "slug": "let-s-get-ahead-at-cornell",
+      "name": "Let's Get Ahead at Cornell",
+      "expected_category": "service",
+      "topics": [
+        "service"
+      ],
+      "tags": [
+        "service:mentoring",
+        "service:volunteering"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74374",
+      "basis": "使命明确免费辅导、导师支持及社区物资捐赠。"
+    },
+    {
+      "slug": "lgbt-resource-center",
+      "name": "LGBT Resource Center",
+      "expected_category": "campus",
+      "topics": [
+        "community",
+        "service"
+      ],
+      "tags": [
+        "community:heritage",
+        "service:accessibility"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_35421",
+      "basis": "官方使命明确为LGBTQ社群支持与倡导。"
+    },
+    {
+      "slug": "logos-the-cornell-undergraduate-philosophy-club-and-journal",
+      "name": "Logos: The Cornell Undergraduate Philosophy Club and Journal",
+      "expected_category": "academic",
+      "topics": [
+        "media"
+      ],
+      "tags": [
+        "media:publications",
+        "media:writing"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27231",
+      "basis": "使命明确为本科哲学论文编辑、评审和出版；问卷没有哲学主题。"
+    },
+    {
+      "slug": "loko",
+      "name": "LOKO",
+      "expected_category": "performing-arts",
+      "topics": [
+        "arts",
+        "community"
+      ],
+      "tags": [
+        "arts:dance",
+        "community:heritage"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27232",
+      "basis": "使命明确以舞蹈表演传播韩国音乐及文化。"
+    },
+    {
+      "slug": "mac-doctoral-peer-mentoring-club",
+      "name": "MAC Doctoral Peer Mentoring Club",
+      "expected_category": "graduate",
+      "topics": [
+        "service"
+      ],
+      "tags": [
+        "service:mentoring"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27236",
+      "basis": "使命明确为博士生同伴指导及新生支持。"
+    },
+    {
+      "slug": "mass-spectrometry-student-society-at-cornell",
+      "name": "Mass Spectrometry Student Society at Cornell",
+      "expected_category": "academic",
+      "topics": [
+        "science"
+      ],
+      "tags": [
+        "science:chemistry",
+        "science:biology"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74340",
+      "basis": "使命明确为质谱及组学研究交流。"
+    },
+    {
+      "slug": "mastering-unique-nutritious-culinary-hacks-at-cornell",
+      "name": "Mastering Unique, Nutritious Culinary Hacks at Cornell",
+      "expected_category": "interest",
+      "topics": [
+        "games"
+      ],
+      "tags": [
+        "games:food"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74373",
+      "basis": "使命明确为健康饮食与烹饪技能。"
+    },
+    {
+      "slug": "med-in-black-association",
+      "name": "Med-In Black Association",
+      "expected_category": "pre-professional",
+      "topics": [
+        "science",
+        "community",
+        "service"
+      ],
+      "tags": [
+        "science:health",
+        "community:heritage",
+        "service:accessibility"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74048",
+      "basis": "使命明确为黑人预健康职业社群及医疗公平。"
+    },
+    {
+      "slug": "mews-and-loving-house-the-lgbtq-living-learning-unit",
+      "name": "Mews and Loving House: the LGBTQ+ Living Learning Unit",
+      "expected_category": "residential",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:heritage"
+      ],
+      "source_url": "https://scl.cornell.edu/residential-life/housing/campus-housing/upper-level-undergraduates/program-houses/loving-house",
+      "basis": "学校住房介绍明确Loving House为位于Mews Hall的LGBTQ主题居住社区；不推断居民身份。"
+    },
+    {
+      "slug": "minorities-in-agriculture-natural-resources-and-related-sciences",
+      "name": "Minorities in Agriculture Natural Resources and Related Sciences",
+      "expected_category": "cultural",
+      "topics": [
+        "science"
+      ],
+      "tags": [
+        "science:environment"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27242",
+      "basis": "使命明确为农业、自然资源及环境科学学习与职业发展。"
+    },
+    {
+      "slug": "mosaic-hospitality-association",
+      "name": "Mosaic Hospitality Association",
+      "expected_category": "pre-professional",
+      "topics": [
+        "business"
+      ],
+      "tags": [
+        "business:hospitality"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27311",
+      "basis": "使命明确为酒店服务行业人才教育及职业支持。"
+    },
+    {
+      "slug": "movimiento-estudiantil-chican-at-de-aztlan",
+      "name": "Movimiento Estudiantil Chican at de Aztlan",
+      "expected_category": "cultural",
+      "topics": [
+        "community",
+        "service"
+      ],
+      "tags": [
+        "community:heritage",
+        "service:accessibility"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27254",
+      "basis": "使命明确为Chicanx文化教育及边缘群体支持。"
+    },
+    {
+      "slug": "mu-epsilon-delta",
+      "name": "Mu Epsilon Delta",
+      "expected_category": "pre-professional",
+      "topics": [
+        "science"
+      ],
+      "tags": [
+        "science:health"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74414",
+      "basis": "使命明确为健康专业教育及职业准备。"
+    },
+    {
+      "slug": "muslim-educational-and-cultural-association",
+      "name": "Muslim Educational and Cultural Association",
+      "expected_category": "religious",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:faith",
+        "community:heritage"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27253",
+      "basis": "使命明确为伊斯兰宗教与文化教育服务。"
+    },
+    {
+      "slug": "native-american-and-indigenous-students-at-cornell",
+      "name": "Native American and Indigenous Students At Cornell",
+      "expected_category": "cultural",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:heritage"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27290",
+      "basis": "使命明确为美洲原住民文化及社群联系。"
+    },
+    {
+      "slug": "nazaqat",
+      "name": "Nazaqat",
+      "expected_category": "performing-arts",
+      "topics": [
+        "arts",
+        "community"
+      ],
+      "tags": [
+        "arts:dance",
+        "community:heritage"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27288",
+      "basis": "使命明确为Kathak古典印度舞及融合编舞。"
+    },
+    {
+      "slug": "office-of-spirituality-and-meaning-making",
+      "name": "Office of Spirituality and Meaning-Making",
+      "expected_category": "campus",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:faith"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_36769",
+      "basis": "官方职责明确为信仰、灵性探索及宗教服务。"
+    },
+    {
+      "slug": "outdoor-odyssey",
+      "name": "Outdoor Odyssey",
+      "expected_category": "religious",
+      "topics": [
+        "wellbeing"
+      ],
+      "tags": [
+        "wellbeing:outdoors"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27326",
+      "basis": "使命明确为新生及转学生户外迎新活动。"
+    },
+    {
+      "slug": "pakistani-students-association",
+      "name": "Pakistani Students Association",
+      "expected_category": "cultural",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:heritage",
+        "community:international"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27330",
+      "basis": "使命明确为巴基斯坦学生文化与社群支持。"
+    },
+    {
+      "slug": "pan-african-students-association",
+      "name": "Pan-African Students Association",
+      "expected_category": null,
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:heritage"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26812",
+      "basis": "使命明确泛非文化、历史及社群团结。"
+    },
+    {
+      "slug": "parker-center-for-investment-research",
+      "name": "Parker Center for Investment Research",
+      "expected_category": "campus",
+      "topics": [
+        "business"
+      ],
+      "tags": [
+        "business:finance"
+      ],
+      "source_url": "https://business.cornell.edu/centers/parker/",
+      "basis": "商学院官方介绍明确为证券分析、资产管理及投资研究教育。"
+    },
+    {
+      "slug": "pre-dental-society-at-cornell",
+      "name": "Pre-Dental Society at Cornell",
+      "expected_category": "pre-professional",
+      "topics": [
+        "science"
+      ],
+      "tags": [
+        "science:health"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_28045",
+      "basis": "使命明确为牙科职业兴趣。"
+    },
+    {
+      "slug": "pre-veterinary-society",
+      "name": "Pre-Veterinary Society",
+      "expected_category": "pre-professional",
+      "topics": [
+        "science"
+      ],
+      "tags": [
+        "science:health"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27383",
+      "basis": "使命明确为兽医教育和职业支持。"
+    },
+    {
+      "slug": "pro-yos",
+      "name": "Pro-Yos",
+      "expected_category": "religious",
+      "topics": [
+        "arts"
+      ],
+      "tags": [],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_45610",
+      "basis": "使命明确为空竹学习与表演；问卷没有准确空竹细分，不硬套舞蹈或手工。"
+    },
+    {
+      "slug": "project-smile-global-cornell",
+      "name": "Project Smile Global Cornell",
+      "expected_category": null,
+      "topics": [
+        "science",
+        "service"
+      ],
+      "tags": [
+        "service:health-outreach",
+        "science:health"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74350",
+      "basis": "使命明确为口腔健康教育、牙科活动及医疗公平。"
+    },
+    {
+      "slug": "protestant-cooperative-ministry-at-cornell",
+      "name": "Protestant Cooperative Ministry at Cornell",
+      "expected_category": "religious",
+      "topics": [
+        "community",
+        "service"
+      ],
+      "tags": [
+        "community:faith",
+        "service:volunteering"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27337",
+      "basis": "使命明确为基督教礼拜与社区服务。"
+    },
+    {
+      "slug": "proyecto-palante",
+      "name": "Proyecto Palante",
+      "expected_category": "cultural",
+      "topics": [
+        "arts",
+        "community"
+      ],
+      "tags": [
+        "arts:dance",
+        "community:heritage"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27332",
+      "basis": "使命明确通过舞蹈及音乐传播拉丁文化。"
+    },
+    {
+      "slug": "quiz-bowl-club-cornell",
+      "name": "Quiz Bowl Club, Cornell",
+      "expected_category": "interest",
+      "topics": [
+        "games"
+      ],
+      "tags": [],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27389",
+      "basis": "使命明确为知识问答比赛；没有准确细分，不硬套桌游或电子游戏。"
+    },
+    {
+      "slug": "rainy-day",
+      "name": "Rainy Day",
+      "expected_category": "interest",
+      "topics": [
+        "media"
+      ],
+      "tags": [
+        "media:publications",
+        "media:writing"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27391",
+      "basis": "使命明确为学生文学杂志编辑及出版。"
+    },
+    {
+      "slug": "risley-ministry-for-arts-and-shops-development",
+      "name": "Risley Ministry for Arts and Shops Development",
+      "expected_category": null,
+      "topics": [
+        "arts",
+        "games"
+      ],
+      "tags": [
+        "games:crafts"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26586",
+      "basis": "使命明确为艺术工坊与制作空间的安全培训和使用。"
+    },
+    {
+      "slug": "rock-climbing-club-at-cornell",
+      "name": "Rock Climbing Club at Cornell",
+      "expected_category": "religious",
+      "topics": [
+        "wellbeing"
+      ],
+      "tags": [
+        "wellbeing:individual-sports",
+        "wellbeing:outdoors"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27407",
+      "basis": "使命明确为攀岩训练、比赛及户外攀岩旅行。"
+    },
+    {
+      "slug": "running-club-at-cornell",
+      "name": "Running Club at Cornell",
+      "expected_category": "sports",
+      "topics": [
+        "wellbeing"
+      ],
+      "tags": [
+        "wellbeing:individual-sports",
+        "wellbeing:fitness"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26848",
+      "basis": "使命明确为跑步训练及比赛。"
+    },
+    {
+      "slug": "sages-student-association-of-the-geneva-experiment-station",
+      "name": "SAGES - Student Association of the Geneva Experiment Station",
+      "expected_category": "graduate",
+      "topics": [
+        "science"
+      ],
+      "tags": [],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27426",
+      "basis": "使命明确为农业科学学习及相关议题交流，具体学科留空。"
+    },
+    {
+      "slug": "salsa-pa-lante-casineros-at-cornell",
+      "name": "Salsa ¡Pa’lante! Casineros at Cornell",
+      "expected_category": "performing-arts",
+      "topics": [
+        "arts",
+        "community"
+      ],
+      "tags": [
+        "arts:dance",
+        "community:heritage"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27430",
+      "basis": "使命明确为古巴Salsa舞蹈教学、编舞和表演。"
+    },
+    {
+      "slug": "senstech-cornell",
+      "name": "SensTech Cornell",
+      "expected_category": "project-team",
+      "topics": [
+        "technology",
+        "science"
+      ],
+      "tags": [
+        "science:health",
+        "science:biology"
+      ],
+      "source_url": "https://www.cornellsenstech.com/",
+      "basis": "官网明确研发实验室外可用的生物传感器。"
+    },
+    {
+      "slug": "sephardi-mizrahi-student-council",
+      "name": "Sephardi & Mizrahi Student Council",
+      "expected_category": "religious",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:heritage"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_67447",
+      "basis": "使命明确为塞法迪与米兹拉希犹太文化传承；未明确宗教实践。"
+    },
+    {
+      "slug": "shadows-dance-troupe",
+      "name": "Shadows Dance Troupe",
+      "expected_category": "performing-arts",
+      "topics": [
+        "arts"
+      ],
+      "tags": [
+        "arts:dance"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27469",
+      "basis": "使命明确为舞蹈学习及表演。"
+    },
+    {
+      "slug": "sikh-students-association",
+      "name": "Sikh Students Association",
+      "expected_category": "religious",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:faith",
+        "community:heritage"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27482",
+      "basis": "使命明确为锡克教信仰实践及文化教育。"
+    },
+    {
+      "slug": "snail-mail-club-at-cornell",
+      "name": "Snail Mail Club at Cornell",
+      "expected_category": "interest",
+      "topics": [
+        "arts"
+      ],
+      "tags": [],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74383",
+      "basis": "目录明确为视觉艺术组织，使命为创意书信活动；不推断文学写作或特定手工形式。"
+    },
+    {
+      "slug": "society-for-india",
+      "name": "Society for India",
+      "expected_category": "cultural",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:heritage",
+        "community:exchange"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27494",
+      "basis": "使命明确为印度及侨民文化、跨文化交流。"
+    },
+    {
+      "slug": "society-for-the-promotion-of-indian-classical-music-and-culture-amongst-youth",
+      "name": "Society for the Promotion of Indian Classical Music And Culture Amongst Youth",
+      "expected_category": "performing-arts",
+      "topics": [
+        "arts",
+        "community"
+      ],
+      "tags": [
+        "arts:music",
+        "community:heritage"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27503",
+      "basis": "使命明确为南亚古典音乐及文化演出。"
+    },
+    {
+      "slug": "society-of-physics-students",
+      "name": "Society of Physics Students",
+      "expected_category": "academic",
+      "topics": [
+        "science"
+      ],
+      "tags": [
+        "science:physics"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27496",
+      "basis": "官方组织类型为科学专业组织，使命明确为本科物理学社群。"
+    },
+    {
+      "slug": "society-of-women-engineers-at-cornell-university",
+      "name": "Society of Women Engineers at Cornell University",
+      "expected_category": "pre-professional",
+      "topics": [
+        "technology",
+        "service"
+      ],
+      "tags": [
+        "service:accessibility"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26840",
+      "basis": "使命明确工程领域女性发展及多样性倡导。"
+    },
+    {
+      "slug": "soulaan-nation",
+      "name": "Soulaan Nation",
+      "expected_category": "cultural",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:heritage"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_71949",
+      "basis": "使命明确为非裔美国文化与社群活动。"
+    },
+    {
+      "slug": "steminist-movement-at-cornell",
+      "name": "Steminist Movement at Cornell",
+      "expected_category": "academic",
+      "topics": [
+        "technology",
+        "science",
+        "service"
+      ],
+      "tags": [
+        "service:mentoring",
+        "service:accessibility"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_50502",
+      "basis": "使命明确为女生提供免费STEM教育并缩小性别差距。"
+    },
+    {
+      "slug": "student-neurodiversity-alliance-at-cornell",
+      "name": "Student Neurodiversity Alliance at Cornell",
+      "expected_category": "service",
+      "topics": [
+        "service"
+      ],
+      "tags": [
+        "service:accessibility"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_72684",
+      "basis": "使命明确为神经多样性接纳及校园权益倡导。"
+    },
+    {
+      "slug": "super-smash-brothers-club-at-cornell",
+      "name": "Super Smash Brothers Club at Cornell",
+      "expected_category": "gaming",
+      "topics": [
+        "games"
+      ],
+      "tags": [
+        "games:video-games"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26838",
+      "basis": "使命明确为任天堂明星大乱斗游戏活动。"
+    },
+    {
+      "slug": "swing-syndicate-at-cornell",
+      "name": "Swing Syndicate at Cornell",
+      "expected_category": "performing-arts",
+      "topics": [
+        "arts"
+      ],
+      "tags": [
+        "arts:dance"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26742",
+      "basis": "使命明确为Swing舞蹈教学及活动。"
+    },
+    {
+      "slug": "table-tennis-club-at-cornell",
+      "name": "Table Tennis Club at Cornell",
+      "expected_category": "sports",
+      "topics": [
+        "wellbeing"
+      ],
+      "tags": [
+        "wellbeing:individual-sports"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26878",
+      "basis": "使命明确为乒乓球技能与练习。"
+    },
+    {
+      "slug": "taiko-at-cornell",
+      "name": "Taiko at Cornell",
+      "expected_category": "performing-arts",
+      "topics": [
+        "arts",
+        "community"
+      ],
+      "tags": [
+        "arts:music",
+        "community:heritage"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27618",
+      "basis": "使命明确为日本太鼓演奏及文化传播。"
+    },
+    {
+      "slug": "taiwanese-american-student-association-at-cornell",
+      "name": "Taiwanese American Student Association at Cornell",
+      "expected_category": "cultural",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:heritage"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26872",
+      "basis": "使命明确为台湾文化教育与社群活动。"
+    },
+    {
+      "slug": "tango-at-cornell",
+      "name": "Tango at Cornell",
+      "expected_category": "performing-arts",
+      "topics": [
+        "arts"
+      ],
+      "tags": [
+        "arts:dance"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27136",
+      "basis": "使命明确为Tango舞蹈活动。"
+    },
+    {
+      "slug": "the-chavurah-at-cornell",
+      "name": "The Chavurah at Cornell",
+      "expected_category": "religious",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:faith",
+        "community:heritage"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74211",
+      "basis": "使命明确为犹太文化及宗教实践。"
+    },
+    {
+      "slug": "the-episcopal-church-at-cornell",
+      "name": "The Episcopal Church at Cornell",
+      "expected_category": "religious",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:faith"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_28010",
+      "basis": "使命明确为基督教信仰及宗教服务。"
+    },
+    {
+      "slug": "the-responsible-artificial-intelligence-network",
+      "name": "The Responsible Artificial Intelligence Network",
+      "expected_category": "academic",
+      "topics": [
+        "technology"
+      ],
+      "tags": [
+        "technology:ai-data"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74121",
+      "basis": "使命明确为人工智能项目、讨论及讲座。"
+    },
+    {
+      "slug": "the-thomistic-institute-at-cornell-university",
+      "name": "The Thomistic Institute at Cornell University",
+      "expected_category": "religious",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:faith"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_29663",
+      "basis": "使命明确为天主教思想传统及读书讨论。"
+    },
+    {
+      "slug": "undergraduate-biomedical-engineering-society-at-cornell",
+      "name": "Undergraduate Biomedical Engineering Society at Cornell",
+      "expected_category": "academic",
+      "topics": [
+        "technology",
+        "science"
+      ],
+      "tags": [
+        "science:health"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26624",
+      "basis": "使命明确为生物医学工程学术、研究及教育交流。"
+    },
+    {
+      "slug": "vc-johnson",
+      "name": "VC@Johnson",
+      "expected_category": "graduate",
+      "topics": [
+        "business"
+      ],
+      "tags": [
+        "business:finance"
+      ],
+      "source_url": "https://johnson.campusgroups.com/vcjohnson/home/",
+      "basis": "Johnson官方组织主页明确为风险投资交流、行业学习和会议。"
+    },
+    {
+      "slug": "vet-american-association-of-equine-practitioners-student-chapter",
+      "name": "VET - American Association of Equine Practitioners Student Chapter",
+      "expected_category": "graduate",
+      "topics": [
+        "science"
+      ],
+      "tags": [
+        "science:health"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27439",
+      "basis": "使命明确为马科动物兽医医学学习与实践。"
+    },
+    {
+      "slug": "vet-american-association-of-small-ruminant-practitioners-student-chapter",
+      "name": "VET - American Association of Small Ruminant Practitioners - Student Chapter",
+      "expected_category": "graduate",
+      "topics": [
+        "science"
+      ],
+      "tags": [
+        "science:health"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26516",
+      "basis": "使命明确为小型反刍动物照护及兽医操作学习。"
+    },
+    {
+      "slug": "vet-american-veterinary-society-of-animal-behavior-student-chapter",
+      "name": "Vet - American Veterinary Society of Animal Behavior, Student Chapter",
+      "expected_category": "graduate",
+      "topics": [
+        "science"
+      ],
+      "tags": [
+        "science:health",
+        "science:biology"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26520",
+      "basis": "使命明确为动物行为与兽医医学教育。"
+    },
+    {
+      "slug": "vet-association-for-non-traditional-students-at-cornell-college-of-veterinary-me",
+      "name": "VET - Association for Non-traditional Students at Cornell College of Veterinary Medicine",
+      "expected_category": "graduate",
+      "topics": [
+        "service"
+      ],
+      "tags": [
+        "service:accessibility"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74387",
+      "basis": "使命明确支持非传统年龄与经历的兽医学生及包容性服务。"
+    },
+    {
+      "slug": "vet-association-of-veterinary-scientists",
+      "name": "VET - Association of Veterinary Scientists",
+      "expected_category": "graduate",
+      "topics": [
+        "science"
+      ],
+      "tags": [
+        "science:health",
+        "science:biology"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26590",
+      "basis": "使命明确为兽医科学研究协作。"
+    },
+    {
+      "slug": "vet-cvm-peer-mentors",
+      "name": "VET - CVM Peer Mentors",
+      "expected_category": "graduate",
+      "topics": [
+        "service"
+      ],
+      "tags": [
+        "service:mentoring"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74130",
+      "basis": "使命明确为兽医新生提供同伴指导及过渡支持。"
+    },
+    {
+      "slug": "vet-shelter-medicine-club",
+      "name": "VET - Shelter Medicine Club",
+      "expected_category": "graduate",
+      "topics": [
+        "science",
+        "service"
+      ],
+      "tags": [
+        "science:health",
+        "service:volunteering"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27474",
+      "basis": "使命明确在动物收容机构开展兽医临床服务。"
+    },
+    {
+      "slug": "vet-small-animal-clinical-skills-club",
+      "name": "VET - Small Animal Clinical Skills Club",
+      "expected_category": "graduate",
+      "topics": [
+        "science"
+      ],
+      "tags": [
+        "science:health"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27424",
+      "basis": "使命明确为小动物临床技能训练及实验操作。"
+    },
+    {
+      "slug": "vet-student-american-veterinary-medical-association-at-cornell",
+      "name": "VET - Student American Veterinary Medical Association at Cornell",
+      "expected_category": "religious",
+      "topics": [
+        "science"
+      ],
+      "tags": [
+        "science:health"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27584",
+      "basis": "使命明确为兽医专业知识、伦理及行业交流。"
+    },
+    {
+      "slug": "vet-tabletop-vets",
+      "name": "VET - Tabletop Vets",
+      "expected_category": "gaming",
+      "topics": [
+        "games"
+      ],
+      "tags": [
+        "games:tabletop"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27850",
+      "basis": "使命明确为棋盘、卡牌及纸笔桌游。"
+    },
+    {
+      "slug": "vet-the-association-of-asian-veterinary-medical-professionals-at-cornell",
+      "name": "VET - The Association of Asian Veterinary Medical Professionals at Cornell",
+      "expected_category": "graduate",
+      "topics": [
+        "science",
+        "community",
+        "service"
+      ],
+      "tags": [
+        "science:health",
+        "community:heritage",
+        "service:mentoring"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_56681",
+      "basis": "使命明确为亚裔兽医教育及面向青少年的导师支持。"
+    },
+    {
+      "slug": "vet-ultrasound-a-cappella",
+      "name": "VET - Ultrasound A Cappella",
+      "expected_category": "performing-arts",
+      "topics": [
+        "arts"
+      ],
+      "tags": [
+        "arts:music"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27587",
+      "basis": "使命明确为兽医学生合唱、编曲和演出。"
+    },
+    {
+      "slug": "vet-veterinary-business-management-association",
+      "name": "VET - Veterinary Business Management Association",
+      "expected_category": "religious",
+      "topics": [
+        "business"
+      ],
+      "tags": [],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27573",
+      "basis": "使命明确为兽医领域商业管理知识；无具体金融或创业活动依据。"
+    },
+    {
+      "slug": "vet-women-s-veterinary-leadership-development-initiative-student-chapter",
+      "name": "VET - Women's Veterinary Leadership Development Initiative, Student Chapter",
+      "expected_category": null,
+      "topics": [
+        "service"
+      ],
+      "tags": [
+        "service:mentoring",
+        "service:accessibility"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27449",
+      "basis": "使命明确为兽医行业女性领导力及导师支持。"
+    },
+    {
+      "slug": "vet-zoo-and-wildlife-society",
+      "name": "VET - Zoo and Wildlife Society",
+      "expected_category": "graduate",
+      "topics": [
+        "science"
+      ],
+      "tags": [
+        "science:health"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27622",
+      "basis": "使命明确为动物园及野生动物兽医照护教育。"
+    },
+    {
+      "slug": "wanawake-wa-wari-cooperative",
+      "name": "Wanawake Wa Wari Cooperative",
+      "expected_category": "residential",
+      "topics": [
+        "community"
+      ],
+      "tags": [
+        "community:heritage"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27597",
+      "basis": "住宿使命明确为非裔女性文化及社群支持。"
+    },
+    {
+      "slug": "webdev",
+      "name": "WebDev",
+      "expected_category": null,
+      "topics": [
+        "technology"
+      ],
+      "tags": [
+        "technology:software"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_64500",
+      "basis": "使命明确为网页设计及软件开发。"
+    },
+    {
+      "slug": "women-in-computing-at-cornell",
+      "name": "Women in Computing at Cornell",
+      "expected_category": "academic",
+      "topics": [
+        "technology",
+        "service"
+      ],
+      "tags": [
+        "service:accessibility",
+        "service:mentoring"
+      ],
+      "source_url": "https://wicc.acm.org/",
+      "basis": "组织官网明确促进计算机领域包容、技术发展及导师支持；未强加软件开发或AI标签。"
+    },
+    {
+      "slug": "women-in-public-policy",
+      "name": "Women in Public Policy",
+      "expected_category": "graduate",
+      "topics": [
+        "service",
+        "policy"
+      ],
+      "tags": [
+        "policy:discussion",
+        "service:accessibility"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27607",
+      "basis": "使命明确促进公共政策职业交流及平等包容。"
+    },
+    {
+      "slug": "women-s-ice-hockey-club-at-cornell",
+      "name": "Women's Ice Hockey Club at Cornell",
+      "expected_category": "sports",
+      "topics": [
+        "wellbeing"
+      ],
+      "tags": [
+        "wellbeing:team-sports"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_26942",
+      "basis": "使命明确为冰球队训练及比赛。"
+    },
+    {
+      "slug": "women-s-leadership-initiative-at-cornell",
+      "name": "Women's Leadership Initiative at Cornell",
+      "expected_category": "pre-professional",
+      "topics": [
+        "service"
+      ],
+      "tags": [
+        "service:accessibility"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_46907",
+      "basis": "使命明确支持女性领导力及发展机会。"
+    },
+    {
+      "slug": "wushu-club-at-cornell",
+      "name": "Wushu Club at Cornell",
+      "expected_category": "religious",
+      "topics": [
+        "wellbeing"
+      ],
+      "tags": [
+        "wellbeing:individual-sports"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_27615",
+      "basis": "使命明确为武术练习及表演。"
+    },
+    {
+      "slug": "zoo-exotics-wildlife-medicine-at-cornell",
+      "name": "Zoo, Exotics, & Wildlife Medicine at Cornell",
+      "expected_category": "graduate",
+      "topics": [
+        "science"
+      ],
+      "tags": [
+        "science:health"
+      ],
+      "source_url": "https://cornell.campusgroups.com/club_signup?group_type=&view=all#club_74425",
+      "basis": "使命明确为动物园、异宠和野生动物的兽医照护教育。"
+    }
+  ]
+}
