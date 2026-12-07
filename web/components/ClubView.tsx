@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react'
 import DayBrowser from './DayBrowser'
 import { apiGet, eventsPath } from '@/lib/api'
 import { categoryLabel } from '@/lib/categories'
-import { CLUB_INTEREST_LABELS } from '@/lib/club-interest-labels'
+import { INTEREST_LABELS, interestSummary, ORGANIZATION_TYPES } from '@/lib/club-interests'
 import { useFollows } from '@/lib/follows'
 import type { EventItem } from '@/lib/types'
 
@@ -23,7 +23,8 @@ export default function ClubView({ slug, name }: { slug: string; name: string })
   }, [slug])
 
   const org = orgs.find((o) => o.slug === slug)
-  const label = categoryLabel(org?.category ?? null)
+  const label = interestSummary(org ?? {})
+  const organizationType = ORGANIZATION_TYPES.some(([id]) => id === org?.category) ? categoryLabel(org?.category ?? null) : null
   const following = isFollowing(slug)
 
   return (
@@ -44,9 +45,8 @@ export default function ClubView({ slug, name }: { slug: string; name: string })
         )}
       </div>
 
-      {org?.tags?.length ? <div className="chips" aria-label="Club interests">
-        {org.tags.map(tag => <span className="chip" key={tag}>{CLUB_INTEREST_LABELS[tag]}</span>)}
-      </div> : null}
+      {organizationType ? <p className="sub">Organization type: {organizationType}</p> : null}
+      {org?.tags?.length ? <div className="chips" aria-label="Club interests">{org.tags.map(tag => <span className="chip" key={tag}>{INTEREST_LABELS[tag] ?? tag}</span>)}</div> : null}
       {!events
         ? <p className="status">Loading…</p>
         : events.length

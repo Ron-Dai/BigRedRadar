@@ -493,3 +493,18 @@ a { color: inherit; }
   overflow-y: auto;
   scrollbar-width: thin;
 }
+
+/* Survey-aligned club interests, with organization types kept separate. */
+.club-filters { margin-top: 22px; }
+.filter-title { margin: 0 0 6px; font-size: 15px; }
+.club-filters > .sub { font-size: 13px; color: var(--muted); }
+.club-filters > .pills { flex-wrap: wrap; gap: 8px 20px; }
+.pill:disabled, .chip:disabled { opacity: 0.4; cursor: default; }
+.filter-details { border-bottom: 1px solid var(--tick); padding: 14px 0; }
+.filter-details summary { cursor: pointer; font-size: 13px; color: var(--muted); }
+.filter-details .pills { flex-wrap: wrap; gap: 8px 20px; }
+.interest-group { border: 0; padding: 14px 0 0; margin: 0; min-width: 0; }
+.interest-group legend { float: left; width: 100%; margin-bottom: 4px; font-size: 12px; color: var(--muted); }
+.interest-group .chips { clear: both; }
+.filter-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin: 14px 0; font-size: 13px; }
+.filter-actions label { display: flex; align-items: center; gap: 6px; }

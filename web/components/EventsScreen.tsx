@@ -9,6 +9,8 @@ import { apiGet, eventsPath } from '@/lib/api'
 import { matches } from '@/lib/dates'
 import { useFollows } from '@/lib/follows'
 import type { EventItem } from '@/lib/types'
+import { TOPICS } from '@/lib/survey'
+import { clubTopics, UNCLASSIFIED } from '@/lib/club-interests'
 
 type Props = {
   title: string
@@ -22,7 +24,7 @@ type Props = {
 
 export default function EventsScreen({ title, subtitle, slugs, categories = false, emptyAction = false, showEdit = false, clubs = false }: Props) {
   const router = useRouter()
-  const { isFollowing, setMany } = useFollows()
+  const { isFollowing, setMany, orgs } = useFollows()
   const [events, setEvents] = useState<EventItem[] | null>(null)
   const [q, setQ] = useState('')
   const [picks, setPicks] = useState<Set<string>>(new Set())
@@ -42,18 +44,22 @@ export default function EventsScreen({ title, subtitle, slugs, categories = fals
     return () => { alive = false }
   }, [key])
 
+  const topicsBySlug = useMemo(() => new Map(orgs.map(org => [org.slug, clubTopics(org)])), [orgs])
   const counts = useMemo(() => {
     const m = new Map<string, number>()
     for (const e of events ?? []) {
-      if (!e.org_category) continue
-      m.set(e.org_category, (m.get(e.org_category) ?? 0) + 1)
+      const topics = topicsBySlug.get(e.org_slug) ?? []
+      for (const id of topics.length ? topics : [UNCLASSIFIED]) m.set(id, (m.get(id) ?? 0) + 1)
     }
     return m
-  }, [events])
+  }, [events, topicsBySlug])
 
   if (!events) return <p className="status">Loading…</p>
 
-  const inPicks = picks.size ? events.filter((e) => picks.has(e.org_category ?? '')) : events
+  const inPicks = picks.size ? events.filter(e => {
+    const topics = topicsBySlug.get(e.org_slug) ?? []
+    return topics.some(id => picks.has(id)) || (!topics.length && picks.has(UNCLASSIFIED))
+  }) : events
   const inClubs = viewing.size ? inPicks.filter((e) => viewing.has(e.org_slug)) : inPicks
   const query = q.trim().toLowerCase()
   const shown = query ? inClubs.filter((e) => matches(e, query)) : inClubs
@@ -107,7 +113,9 @@ export default function EventsScreen({ title, subtitle, slugs, categories = fals
       />
 
       {categories && (
-        <CategoryPills counts={counts} picks={picks} onToggle={togglePick} />
+        <CategoryPills options={TOPICS} showEmpty label="Event interest topics" counts={counts} picks={picks}
+          onToggle={togglePick} allCount={events.length}
+          extra={counts.get(UNCLASSIFIED) ? [{ key: UNCLASSIFIED, label: 'Not yet categorized', count: counts.get(UNCLASSIFIED)! }] : []} />
       )}
 
       {clubs && (
